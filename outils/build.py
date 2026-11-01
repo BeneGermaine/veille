@@ -118,6 +118,7 @@ def page_numero(n, prec, suiv, base):
   {photo(base, x.get("image"))}{faits}{enc}</div>
 </section>''')
     entrees = [(x["id"], f"{i + 1:02d}", x["titre"]) for i, x in enumerate(n["etapes"])]
+    if n.get("outils"): entrees.append(("outils", "+", "La boîte à outils"))
     if n.get("metier"): entrees.append(("metier", "+", "Le métier, au-delà de l'IA"))
     if n.get("contexte"): entrees.append(("contexte", "+", "Le contexte"))
     if (n.get("regard") or {}).get("texte"): entrees.append(("regard", "+", "Mon regard"))
@@ -131,10 +132,15 @@ def page_numero(n, prec, suiv, base):
         regard = f'<section class="regard wrap" id="regard" aria-labelledby="t-reg"><div class="etroit"><p class="kicker" id="t-reg">Mon regard</p><blockquote><p>{e(reg["texte"])}</p><footer>{AUTEUR}</footer></blockquote>{tag}</div></section>'
     metier = ""
     if n.get("metier"):
-        cartes = "".join(f'''<article><div class="tags"><span class="tag t-{cle_theme(m["theme"])}">{e(m["theme"])}</span></div><strong class="n">{e(m["chiffre"])}</strong>
+        cartes = "".join(f'''<article>{photo(base, m.get("image"), "photo carte")}<div class="tags"><span class="tag t-{cle_theme(m["theme"])}">{e(m["theme"])}</span></div><strong class="n">{e(m["chiffre"])}</strong>
 <h3>{e(m["titre"])}</h3><p>{e(m["texte"])}</p><div class="chg"><h4>Ce que ça change</h4><p>{e(m["impact"])}</p></div>
-<div class="out">{"".join(lien_out(s[2], "Lire l'article complet", s[0] + ", " + s[1]) for s in m["sources"])}</div></article>''' for m in n["metier"])
+<div class="out">{"".join(lien_out(s[2], "Lire l'article complet", s[0] + (", " + s[1] if s[1] else "")) for s in m["sources"])}</div></article>''' for m in n["metier"])
         metier = f'<section class="section wrap" id="metier" aria-labelledby="t-met"><div class="max"><p class="kicker">Au-delà de l\'IA</p><h2 id="t-met">Le métier</h2><p class="lede">Marketing, communication, design : ce qui bouge dans nos métiers, IA ou pas.</p><div class="mgrid">{cartes}</div></div></section>'
+    # boîte à outils : nouveautés d'outils faciles à adopter (clé optionnelle "outils" : nom, quoi, texte, source, url)
+    outils = ""
+    if n.get("outils"):
+        outils = '<section class="section aussi outils wrap" id="outils" aria-labelledby="t-out"><div class="max"><p class="kicker">À tester cette semaine</p><h2 id="t-out">La boîte à outils</h2><p class="lede">Des nouveautés faciles à adopter, à essayer en quelques minutes.</p><ul>' + "".join(
+            f'<li><strong>{e(o["nom"])}</strong>{(" (" + e(o["quoi"]) + ")") if o.get("quoi") else ""} : {e(o["texte"])} <a href="{e(o["url"])}" target="_blank" rel="noopener">{e(o["source"])} ↗</a></li>' for o in n["outils"]) + "</ul></div></section>"
     ctx = ""
     if n.get("contexte"):
         ctx = '<section class="section wrap" id="contexte" aria-labelledby="t-ctx"><div class="max"><p class="kicker">Pour prendre du recul</p><h2 id="t-ctx">Le contexte</h2><p class="lede">Ce qui éclaire la semaine, au-delà de ses sept jours.</p><div class="cgrid">' + "".join(
@@ -156,7 +162,7 @@ def page_numero(n, prec, suiv, base):
 <div class="wrap"><div class="max"><nav class="sommaire" aria-labelledby="t-som"><h2 id="t-som">Au sommaire</h2><ol>{sommaire}</ol></nav></div></div>
 <section class="chiffres wrap" aria-labelledby="t-k" style="margin-top:clamp(48px,7vw,88px)"><div class="max"><h2 id="t-k">Les chiffres à retenir</h2><div class="kgrid">{cles}</div></div></section>
 {"".join(et)}
-{metier}{ctx}{tend}{regard}{aussi}
+{outils}{metier}{ctx}{tend}{regard}{aussi}
 <nav class="pager wrap" aria-label="Numéros"><div class="max">{p}{s}</div></nav>'''
 
 

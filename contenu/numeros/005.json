@@ -328,6 +328,12 @@
   {
    "theme": "Communication",
    "chiffre": "10 nov.",
+   "image": {
+    "src": "assets/img/005-emoji.jpg",
+    "alt": "Écran de smartphone affichant un clavier d'émojis, teinté de vert et de terre cuite",
+    "style": "collage",
+    "legende": "Photo retouchée aux teintes de la section."
+   },
    "titre": "OPCO 2i fait créer « l'émoji de l'industrie »",
    "texte": "OPCO 2i, l'organisme qui finance la formation dans 29 branches industrielles, lance avec l'agence Publicis LMA un concours national sous sa marque « Avec l'Industrie » : imaginer un émoji qui représente les métiers de l'industrie. Ouvert depuis le 1er octobre aux étudiants, apprentis, salariés et au grand public, jusqu'au 10 novembre ; trois lauréats seront annoncés au Mondial des Métiers de Lyon (10 au 13 décembre), puis proposés au consortium Unicode, qui valide les émojis officiels. Bémol : une seule source.",
    "impact": "Une idée reproductible à petite échelle par une PME industrielle : faire créer plutôt que dire, en impliquant salariés, apprentis et écoles. Bon exemple de marque employeur pour un secteur qui peine à recruter.",

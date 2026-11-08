@@ -1,0 +1,333 @@
+{
+ "numero": 6,
+ "slug": "006",
+ "lundi": "2026-11-09",
+ "label": "Lundi 9 novembre 2026",
+ "titre": "Quand l'IA répond à tout, la voix humaine fait la différence.",
+ "chapo": [
+  "Les assistants IA et les résumés de Google deviennent une porte d'entrée vers l'information, pendant que les contenus générés se multiplient et finissent par tous se ressembler.",
+  "Pour une entreprise B2B comme pour une professionnelle, être visible ne suffit plus : il faut être cité, et surtout être cru, avec une voix qu'on reconnaît."
+ ],
+ "themes": [
+  "IA",
+  "Digital",
+  "Marketing",
+  "Communication",
+  "Design"
+ ],
+ "image": {
+  "src": "assets/img/006-une.jpg",
+  "alt": "Quatre bulles en papier découpé, rose pâle, blanche et kraft, portant chacune un point d'interrogation, sur fond brun",
+  "style": "photo"
+ },
+ "chiffres_cles": [
+  {
+   "chiffre": "1/5",
+   "texte": "c'est la part que représenterait le volume de requêtes « de type recherche » de ChatGPT par rapport à celui de Google, selon le responsable produit de ChatGPT (« environ un cinquième » ; chiffre déclaré par OpenAI, non vérifié de façon indépendante)",
+   "source": "Big Technology, 3 nov.",
+   "url": "https://www.bigtechnology.com/p/openai-chatgpt-search-is-about-20"
+  },
+  {
+   "chiffre": "71 %",
+   "texte": "des Français jugent utiles les résumés générés par l'IA en haut des résultats Google, 87 % chez les 18-34 ans (enquête dentsu Insights pour iProspect*, 1 001 personnes, septembre 2026)",
+   "source": "CB News, 5 nov.",
+   "url": "https://www.cbnews.fr/etudes/ai-overviews-87-18-34-ans-jugent-les-reponses-generees-ia-utiles"
+  },
+  {
+   "chiffre": "47 %",
+   "texte": "des Français disent arrêter de regarder une vidéo ou un post s'ils soupçonnent qu'il a été généré par IA ; 45 % perdent confiance quand une marque utilise des images de produits générées par IA (étude Future Shopper 2026 de VML, 2 000 Français ; surtout B2C, une seule source pour ces deux chiffres)",
+   "source": "J'ai un pote dans la com, 6 nov.",
+   "url": "https://jai-un-pote-dans-la.com/lia-peut-elle-vraiment-influencer-les-achats-ce-que-revele-letude-vml/"
+  },
+  {
+   "chiffre": "54 k€",
+   "texte": "rémunération annuelle brute médiane des cadres du privé en 2026 (fixe et variable), en baisse de 1,8 % sur un an, une première depuis 2010",
+   "source": "Apec, 5 nov.",
+   "url": "https://www.apec.fr/tendances-emploi-cadre/salaires/le-salaire-des-cadres-a-l-epreuve-de-l-inflation.html"
+  }
+ ],
+ "regard": {
+  "texte": "Cette veille est construite avec l'IA, et je l'assume : elle m'aide à chercher, trier, résumer. Mais ce que vous lisez, ce sont mes choix : ce que j'ai gardé, ce que j'ai retiré parce que ça sonnait faux, chaque source que j'ai vérifiée. L'IA m'a apporté de la performance, pas de crédibilité ; ça, aucun agent ne le fabrique. Quand LinkedIn devient une exposition permanente où tous les posts se ressemblent, la seule réponse que je vois, c'est la voix : un avis tranché, une source qu'on peut vérifier, une vraie conversation. C'est vrai pour nous, et c'est vrai pour les marques B2B : revenir à leur plateforme de marque, à leur brand book, à leurs valeurs, plutôt que de laisser l'IA lisser leur ton. On n'achète pas à un contenu, on achète à quelqu'un qu'on croit.",
+  "statut": "valide"
+ },
+ "etapes": [
+  {
+   "id": "recherche",
+   "titre": "Une recherche qui change de porte d'entrée",
+   "faits": [
+    "chatgpt-recherche",
+    "resumes-ia"
+   ],
+   "image": {
+    "src": "assets/img/006-recherche.jpg",
+    "alt": "Des mains sur le clavier d'un ordinateur portable qui affiche une grille de résultats d'images",
+    "style": "photo"
+   }
+  },
+  {
+   "id": "contenus",
+   "titre": "Des contenus à maîtriser",
+   "faits": [
+    "signal-entrainement"
+   ],
+   "image": {
+    "src": "assets/img/006-contenus.jpg",
+    "alt": "Deux mains tapent sur le clavier d'un ordinateur portable gris clair, pull beige, fond blanc",
+    "style": "photo",
+    "accent": "vert"
+   }
+  },
+  {
+   "id": "confiance",
+   "titre": "Une confiance à prouver",
+   "faits": [
+    "detection-images"
+   ],
+   "image": {
+    "src": "assets/img/006-confiance.jpg",
+    "alt": "Trois professionnels en tenue de bureau lisent ensemble un document, assis sur un canapé blanc",
+    "style": "photo"
+   }
+  },
+  {
+   "id": "outils",
+   "titre": "Des outils simples pour gagner du temps",
+   "faits": [
+    "forms-analyse"
+   ],
+   "image": {
+    "src": "assets/img/006-outils.jpg",
+    "alt": "Un homme souriant regarde son smartphone devant un ordinateur portable, dans un espace de coworking",
+    "style": "photo",
+    "accent": "vert"
+   }
+  }
+ ],
+ "faits": {
+  "chatgpt-recherche": {
+   "id": "chatgpt-recherche",
+   "themes": [
+    "IA",
+    "Digital"
+   ],
+   "titre": "ChatGPT revendique un cinquième du volume de recherches de Google",
+   "mot": "Recherche",
+   "resume": "Interrogé dans la newsletter américaine Big Technology (publiée le 3 novembre), le responsable produit de ChatGPT affirme que le volume de requêtes « de type recherche » de ChatGPT représente « environ un cinquième » de celui de Google. Chaque question qui déclenche une recherche sur le web compte comme une recherche. OpenAI annonce aussi 1,2 milliard d'utilisateurs actifs par semaine, contre 1 milliard environ deux mois plus tôt. Bémol : chiffres déclarés par OpenAI, non vérifiés de façon indépendante et sans réponse de Google ; la période et les pays couverts ne sont pas précisés.",
+   "impact": "Faites le test une fois par mois : posez aux principaux assistants IA les dix questions que vos clients se posent avant d'acheter, et notez si votre entreprise est citée, et comment. Le référencement classique reste la base : ces assistants vont chercher leurs réponses sur le web, donc des pages claires, à jour et sourcées comptent toujours.",
+   "sources": [
+    [
+     "Big Technology",
+     "3 nov.",
+     "https://www.bigtechnology.com/p/openai-chatgpt-search-is-about-20"
+    ],
+    [
+     "Search Engine Roundtable",
+     "4 nov.",
+     "https://www.seroundtable.com/chatgpt-20-percent-google-42451.html"
+    ],
+    [
+     "Siècle Digital",
+     "4 nov.",
+     "https://siecledigital.fr/2026/11/04/chatgpt-represente-desormais-20-du-volume-de-recherches-de-google-selon-openai/"
+    ]
+   ],
+   "chiffre": [
+    "1/5",
+    "du volume de Google, selon OpenAI"
+   ]
+  },
+  "resumes-ia": {
+   "id": "resumes-ia",
+   "themes": [
+    "Digital",
+    "Marketing"
+   ],
+   "titre": "Les résumés IA de Google font baisser les clics, selon iProspect*",
+   "mot": "Résumés IA",
+   "resume": "L'agence iProspect* publie les premiers résultats d'une enquête en ligne menée par dentsu Insights en septembre 2026 auprès de 1 001 Français de 18 ans et plus. 71 % jugent utiles les résumés générés par l'IA en haut des résultats Google, 87 % chez les 18-34 ans. L'étude indique une baisse des clics vers les sites qui va de 35 % chez les 65 ans et plus à 44 % chez les 18-34 ans ; près d'un Français sur trois consulte souvent ou systématiquement les sources citées dans ces résumés. Pour l'agence, « nous sommes passés d'une logique de classement à une logique de citation ». Bémol : étude d'une agence qui vend du conseil en recherche et en publicité ; la façon de mesurer la baisse des clics n'est pas détaillée et l'étude complète n'est pas en ligne (présentation prévue en webinaire le 30 novembre). * iProspect est une agence média du groupe publicitaire japonais dentsu, l'un des grands réseaux mondiaux ; peu connue du grand public, elle est bien implantée en France auprès des annonceurs.",
+   "impact": "Regardez l'évolution du trafic de vos pages de conseil et de vos guides depuis l'été, et vérifiez si Google vous cite dans ses résumés. Écrivez des contenus faciles à citer : une réponse claire en début de page, des chiffres sourcés, un auteur identifié.",
+   "sources": [
+    [
+     "CB News",
+     "5 nov.",
+     "https://www.cbnews.fr/etudes/ai-overviews-87-18-34-ans-jugent-les-reponses-generees-ia-utiles"
+    ],
+    [
+     "e-marketing.fr",
+     "6 nov.",
+     "https://www.e-marketing.fr/search-1294/etude-iprospect-google-ai-overviews-fait-chuter-les-clics-vers-les-sites-176346"
+    ],
+    [
+     "The Media Leader",
+     "5 nov.",
+     "https://fr.themedialeader.com/87-des-18-34-ans-jugent-utiles-les-ai-overviews-de-google/"
+    ]
+   ],
+   "chiffre": [
+    "-35 à -44 %",
+    "de clics vers les sites selon l'âge, selon l'étude"
+   ]
+  },
+  "signal-entrainement": {
+   "id": "signal-entrainement",
+   "themes": [
+    "IA",
+    "Digital"
+   ],
+   "titre": "Un signal commun pour dire oui ou non à l'entraînement des IA",
+   "mot": "robots.txt",
+   "resume": "Le 30 octobre, un projet de norme a été déposé à l'IETF (l'organisme qui élabore les standards techniques d'Internet) : une ligne commune à ajouter dans le fichier robots.txt d'un site (le fichier qui indique aux robots ce qu'ils peuvent lire) pour refuser, ou autoriser, l'usage de ses contenus pour entraîner des IA. Les principaux éditeurs d'IA et moteurs de recherche (Google, OpenAI, Microsoft, Anthropic) s'engagent à le respecter : Anthropic l'appliquerait déjà selon le Blog du Modérateur, alors que Search Engine Journal indique qu'il a seulement commencé à le développer ; Bing à partir du 1er février 2027, Google vise début 2027 sans date ferme. Le signal ne concerne que l'entraînement : l'affichage dans les résumés IA se règle ailleurs, et sans nouvelle ligne l'entraînement reste autorisé par défaut. Bémol : le signal n'est qu'un projet, pas encore une norme ; les pages officielles d'OpenAI et de Google n'ont pas pu être lues directement.",
+   "impact": "Décidez avec la personne qui gère votre site ce que vous voulez : être lu par les IA pour être cité, ou protéger certains contenus (études, livres blancs réservés). Le réglage peut se faire dossier par dossier : on peut ouvrir l'espace presse et les guides, et fermer les contenus premium.",
+   "sources": [
+    [
+     "IETF",
+     "30 oct.",
+     "https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/"
+    ],
+    [
+     "Blog du Modérateur",
+     "2 nov.",
+     "https://www.blogdumoderateur.com/google-open-ai-microsoft-anthropic-regle-robots-txt-commune-contre-entrainement-ia/"
+    ],
+    [
+     "PPC Land",
+     "31 oct.",
+     "https://ppc.land/google-and-bing-back-one-robots-txt-rule-to-opt-out-of-ai-training/"
+    ],
+    [
+     "Search Engine Journal",
+     "1er nov.",
+     "https://searchenginejournal.com/google-microsoft-openai-shared-ai-training-opt-out/595387"
+    ]
+   ],
+   "chiffre": [
+    "1er févr. 2027",
+    "première application annoncée (Bing)"
+   ]
+  },
+  "detection-images": {
+   "id": "detection-images",
+   "themes": [
+    "IA",
+    "Design"
+   ],
+   "titre": "Un outil pour repérer les images et vidéos générées par IA",
+   "mot": "Détection",
+   "resume": "Pangram, une jeune entreprise américaine connue pour détecter les textes écrits par IA, étend son outil aux images et aux vidéos (annonce du 4 novembre). Il indique si un visuel est généré par IA, même en partie, avec une carte qui montre les zones suspectes. On peut l'utiliser en ligne (sans compte pour les images, quelques analyses gratuites par jour), via une extension Chrome, ou avec un abonnement à partir de 20 dollars par mois. Bémol : les taux de réussite annoncés (plus de 98 %) viennent des tests de l'entreprise ; lors d'un essai du Blog du Modérateur, l'outil n'a pas repéré un objet généré par IA ajouté à une vraie photo, et les photos retouchées automatiquement par certains smartphones peuvent être signalées à tort.",
+   "impact": "Avant de publier une image reçue d'une agence, d'un partenaire ou d'une banque d'images, un contrôle rapide évite une mauvaise surprise ; un résultat douteux se vérifie à la source, pas sur la seule foi de l'outil. Fixez une règle simple : dire quand un visuel est généré par IA, et garder de vraies photos pour vos équipes, vos clients et vos produits.",
+   "sources": [
+    [
+     "Blog du Modérateur",
+     "5 nov.",
+     "https://www.blogdumoderateur.com/pangram-modeles-reperer-images-videos-generees-ia/"
+    ],
+    [
+     "Siècle Digital",
+     "5 nov.",
+     "https://siecledigital.fr/2026/11/05/pangram-etend-sa-technologie-de-detection-de-lia-aux-images-et-aux-videos/"
+    ]
+   ],
+   "chiffre": [
+    "4 nov.",
+    "images et vidéos, en plus des textes"
+   ]
+  },
+  "forms-analyse": {
+   "id": "forms-analyse",
+   "themes": [
+    "IA",
+    "Marketing"
+   ],
+   "titre": "Faire analyser les réponses d'un questionnaire par l'IA",
+   "mot": "Questionnaires",
+   "resume": "Dans Google Forms, l'outil de questionnaires de Google, Gemini peut désormais analyser les réponses : il repère les tendances et les liens entre les questions, résume les points clés et propose des pistes d'action. Pour les pourcentages et les comptages, il fait les calculs sur les vraies réponses. Le déploiement est progressif depuis le 2 novembre ; pour les entreprises qui reçoivent les nouveautés plus tard, il commence le 19 novembre, et la fonction peut mettre jusqu'à 15 jours à apparaître. Réservé aux offres payantes (Workspace Business Standard et Plus, Enterprise, Google AI Pro et Ultra notamment). Bémol : une seule source (Google), langues non précisées.",
+   "impact": "À tester tout de suite sur un questionnaire de satisfaction après un événement, un webinaire ou une démo : la synthèse qui prenait une demi-journée se prépare en quelques minutes. Relisez toujours les conclusions avant de les partager : l'IA résume, c'est à vous de juger ce qui compte.",
+   "sources": [
+    [
+     "Google Workspace",
+     "5 nov.",
+     "http://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html"
+    ]
+   ],
+   "chiffre": [
+    "2 nov.",
+    "début du déploiement (19 nov. pour une partie des comptes)"
+   ]
+  }
+ },
+ "metier": [
+  {
+   "theme": "Marketing",
+   "chiffre": "54 k€",
+   "titre": "Salaires des cadres : premier recul depuis 2010",
+   "image": {
+    "src": "assets/img/006-emploi.jpg",
+    "alt": "Grand atrium d'un immeuble de bureaux avec verrière, passerelles et plantes",
+    "style": "photo"
+   },
+   "texte": "Selon le baromètre annuel de l'Apec (l'association pour l'emploi des cadres), publié le 5 novembre, la rémunération brute médiane des cadres du privé (fixe et variable) passe à 54 000 € en 2026, contre 55 000 € en 2025 : une baisse de 1,8 %, la première depuis 2010. Seuls 46 % des cadres ont été augmentés (53 % en 2025), et l'Apec estime leur perte de pouvoir d'achat à 3,6 % cette année. Le marketing reste parmi les fonctions les mieux payées, la communication parmi les moins bien payées ; selon BtoB Leaders, la médiane du marketing atteint 60 000 € et 49 % des marketeurs ont été augmentés (52 % un an plus tôt). Les cadres qui ont changé de poste dans leur entreprise s'en sortent le mieux. Enquête menée en juin 2026 auprès de 19 000 cadres du privé. Bémol : les chiffres propres au marketing viennent de BtoB Leaders et n'apparaissent pas sur la page de l'Apec.",
+   "impact": "Pour recruter ou négocier en 2027, le marché se tend : afficher une fourchette de salaire et valoriser l'évolution interne deviennent des arguments. Pour les cadres du marketing, les compétences qui se prouvent (pilotage de projets IA, résultats chiffrés) pèsent davantage dans la négociation.",
+   "sources": [
+    [
+     "Apec",
+     "5 nov.",
+     "https://www.apec.fr/tendances-emploi-cadre/salaires/le-salaire-des-cadres-a-l-epreuve-de-l-inflation.html"
+    ],
+    [
+     "Journal du Net",
+     "5 nov.",
+     "https://www.journaldunet.com/business/1557655-la-remuneration-mediane-des-cadres-du-prive-baisse-de-1-8-selon-l-apec/"
+    ],
+    [
+     "BtoB Leaders",
+     "6 nov.",
+     "https://btob-leaders.com/salaires-commerciaux-marketeurs-2026/"
+    ]
+   ]
+  },
+  {
+   "theme": "Communication",
+   "chiffre": "72 %",
+   "titre": "Les experts, première source de confiance des jeunes",
+   "image": {
+    "src": "assets/img/006-experts.jpg",
+    "alt": "Des personnes discutent debout autour d'un comptoir lors d'un événement en soirée",
+    "style": "photo"
+   },
+   "texte": "Selon un baromètre de L'Etudiant et Brut publié le 5 novembre (enquête en ligne du 16 au 27 octobre auprès de 812 jeunes), 72 % des 15-20 ans font confiance aux experts et spécialistes pour s'informer, et 66 % aux journalistes, contre 14 % aux créateurs TikTok et Instagram et 9 % aux youtubeurs. Ils associent les journalistes à la vérification de l'information (64 %) et aux règles d'éthique (62 %) ; 82 % croisent plusieurs médias. Surtout grand public, mais c'est la génération qui arrive dans les entreprises et chez vos clients. Bémol : panel de L'Etudiant, méthode de redressement non précisée.",
+   "impact": "Une parole d'expert identifiée, avec un nom, un métier et des sources, inspire plus confiance qu'un compte de marque : mettez en avant vos experts internes. Citer ses sources n'est pas un détail : c'est ce que les lecteurs vérifient en premier.",
+   "sources": [
+    [
+     "The Media Leader",
+     "5 nov.",
+     "https://fr.themedialeader.com/66-des-jeunes-font-confiance-aux-journalistes-pour-sinformer/"
+    ],
+    [
+     "CB News",
+     "6 nov.",
+     "https://www.cbnews.fr/medias/les-journalistes-conservent-confiance-jeunes-peinent-susciter-vocations"
+    ]
+   ]
+  },
+  {
+   "theme": "Communication",
+   "chiffre": "30 oct.",
+   "titre": "Une marque B2B qui parle au grand public",
+   "image": {
+    "src": "assets/img/006-marque.jpg",
+    "alt": "Quatre personnes de dos, bras dessus bras dessous, face à un coucher de soleil sur des collines",
+    "style": "photo"
+   },
+   "texte": "Dans une interview publiée le 30 octobre par J'ai un pote dans la com, la vice-présidente marketing corporate, communication et identité de Dassault Systèmes (éditeur français de logiciels de conception 3D pour l'industrie) explique comment l'entreprise se fait connaître au-delà de ses clients. Ses campagnes partent d'un défi humain concret, comme une course nocturne à Paris avec 3 000 salariés, avant de montrer la technologie. Une série documentaire présente les ingénieurs, et une application gratuite oriente les collégiennes vers 14 filières scientifiques (plus de 36 000 visites et 20 000 parcours terminés en un an environ). Son conseil pour les marques B2B : « Il faut rappeler, montrer, marteler ». Bémol : une seule source, chiffres déclarés par l'entreprise.",
+   "impact": "Raconter ce que l'entreprise rend possible dans la vie de tous les jours, c'est aussi un levier de recrutement. Le récit avant la technologie : partir d'une vraie personne et d'un vrai défi, puis montrer la solution.",
+   "sources": [
+    [
+     "J'ai un pote dans la com",
+     "30 oct.",
+     "https://jai-un-pote-dans-la.com/interview-dassault-systemes-victoire-de-margerie/"
+    ]
+   ]
+  }
+ ],
+ "tendance": "La preuve humaine devient un avantage. Les réponses des IA captent une partie des recherches et des clics, et les contenus générés se ressemblent de plus en plus : mêmes tournures, mêmes visuels lisses. Le public apprend à les repérer et décroche dès qu'il a un doute. Les sources qui gagnent la confiance sont celles qu'on peut vérifier : des experts identifiés, des chiffres sourcés, de vraies photos, des échanges réels. Pour les marques B2B, c'est aussi le moment de revenir à leur plateforme de marque, à leur brand book et à leurs valeurs : un outil d'IA écrit par défaut dans le ton de tout le monde, et ce sont ces fondamentaux qui l'empêchent de lisser une marque jusqu'à la faire ressembler à ses concurrents. L'IA reste un formidable outil pour gagner du temps ; la différence se joue sur ce qu'elle ne peut pas inventer : l'expérience, l'avis, les valeurs et la relation."
+}

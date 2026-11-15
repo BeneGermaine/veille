@@ -1,0 +1,331 @@
+{
+ "numero": 7,
+ "slug": "007",
+ "lundi": "2026-11-16",
+ "label": "Lundi 16 novembre 2026",
+ "titre": "La visibilité s'administre, la crédibilité se prouve.",
+ "chapo": [
+  "Cette semaine, ChatGPT ouvre des fiches entreprises avec statistiques, Google et LinkedIn changent la façon dont ils choisissent les contenus, et les agents IA s'installent dans les outils de bureautique et de création.",
+  "Pour une équipe marketing B2B, être trouvé devient un travail d'entretien régulier, pendant que ce qui fait la différence (les rencontres, une création signée, une marque ancrée dans une histoire) reste humain."
+ ],
+ "themes": [
+  "IA",
+  "Digital",
+  "Marketing",
+  "Communication",
+  "Design"
+ ],
+ "image": {
+  "src": "assets/img/007-une.jpg",
+  "alt": "Bulles de dialogue en mousse, bleu clair, jaune, orange et rose, posées sur un fond turquoise",
+  "style": "photo"
+ },
+ "chiffres_cles": [
+  {
+   "chiffre": "17 millions",
+   "texte": "de Français utilisent chaque jour une IA conversationnelle (septembre 2026), trois fois plus qu'en 2025 ; ces outils ne pèsent encore que 1 % du temps passé sur Internet (étude Médiamétrie du 9 novembre, chiffres repris par la presse)",
+   "source": "e-marketing.fr, 10 nov.",
+   "url": "https://www.e-marketing.fr/data-1091/ia-2221/lia-conversationnelle-senvole-en-france-sans-detroner-les-reseaux-sociaux-176432"
+  },
+  {
+   "chiffre": "−18,8 %",
+   "texte": "de publications masquées par les membres lors des tests du nouveau modèle qui choisit les posts du fil LinkedIn (chiffre annoncé par LinkedIn sur ses propres tests)",
+   "source": "Social Media Today, 9 nov.",
+   "url": "https://www.socialmediatoday.com/news/linkedin-explains-its-improved-content-recommendation-system/874206/"
+  },
+  {
+   "chiffre": "+3,2 %",
+   "texte": "d'exposants mais −0,1 % de visites sur les salons professionnels en France, sur les neuf premiers mois de 2026 (Observatoire Unimev, cité par CB News)",
+   "source": "CB News, 12 nov.",
+   "url": "https://www.cbnews.fr/etudes/salons-les-exposants-progressent-les-visiteurs-se-font-plus-rares"
+  },
+  {
+   "chiffre": "2 semaines",
+   "texte": "au maximum : la durée de déploiement annoncée par Google pour sa mise à jour principale de novembre, lancée le 10 novembre dans toutes les langues",
+   "source": "Google, 10 nov.",
+   "url": "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc"
+  }
+ ],
+ "regard": {
+  "texte": "Une fiche dans ChatGPT se revendique en dix minutes, et elle peut devenir une très belle vitrine. Elle a toutes les chances d'être plus visible, et mieux reprise dans les réponses des IA, si le travail de fond est là : une plateforme de marque claire, une identité reconnaissable, une ligne éditoriale tenue dans la durée, des contenus solides et bien référencés depuis des années. C'est une bonne nouvelle pour les équipes marketing et communication qui ont construit ces fondations : tout ce travail prend encore plus de valeur dans les nouveaux outils. Les IA ne remplacent pas une stratégie, elles la font rayonner plus loin. La priorité n'est donc pas de courir après chaque outil, mais de structurer l'équipe autour d'une stratégie éditoriale claire, portée par une ambition, des valeurs et des personnes. Avec cette base, chaque nouvelle plateforme devient une occasion de plus d'être trouvé, compris et choisi.",
+  "statut": "valide"
+ },
+ "etapes": [
+  {
+   "id": "vitrine",
+   "titre": "Une vitrine à revendiquer",
+   "faits": [
+    "fiches-chatgpt"
+   ],
+   "image": {
+    "src": "assets/img/007-vitrine.jpg",
+    "alt": "Schéma : vérifier et revendiquer sa fiche entreprise dans ChatGPT, en 6 étapes",
+    "style": "collage"
+   },
+   "encart": {
+    "titre": "Comment faire, pas à pas",
+    "texte": "1. Se connecter à ChatGPT (un compte gratuit suffit) et ouvrir Business Hub : chatgpt.com/business-hub, aussi dans la barre latérale. 2. Chercher l'entreprise par son nom ; si une fiche existe, la sélectionner, sinon en créer une. 3. Choisir « via un site web » pour une entreprise de services. 4. Prouver le lien avec l'entreprise : e-mail, appel ou SMS au numéro de l'entreprise, ou code sur le nom de domaine. 5. Remplir : raison sociale, numéro d'immatriculation, site, adresse, catégorie, description, logo. 6. Valider son identité (pièce d'identité sur mobile), puis soumettre : la réponse arrive par e-mail. À préparer avant : une description de 3 ou 4 phrases tirée de votre plateforme de marque, vos preuves (références, chiffres) et l'accès à votre nom de domaine."
+   }
+  },
+  {
+   "id": "classements",
+   "titre": "Des classements qui bougent",
+   "faits": [
+    "google-hydrogen",
+    "linkedin-fil"
+   ],
+   "image": {
+    "src": "assets/img/007-classements.jpg",
+    "alt": "Marches blanches qui montent en escalier sur un mur orange",
+    "style": "photo",
+    "accent": "vert"
+   }
+  },
+  {
+   "id": "agents",
+   "titre": "Des outils confiés aux agents",
+   "faits": [
+    "claude-outils",
+    "adobe-agents"
+   ],
+   "image": {
+    "src": "assets/img/007-agents.jpg",
+    "alt": "Petit robot humanoïde blanc, bras écartés, sur fond dégradé bleu et violet",
+    "style": "photo"
+   }
+  }
+ ],
+ "faits": {
+  "fiches-chatgpt": {
+   "id": "fiches-chatgpt",
+   "themes": [
+    "IA",
+    "Digital",
+    "Marketing"
+   ],
+   "titre": "ChatGPT lance les fiches entreprises, avec statistiques de mentions et de clics",
+   "mot": "Fiches entreprises",
+   "resume": "OpenAI lance en bêta « Businesses in ChatGPT », l'équivalent dans ChatGPT de la fiche Google Business Profile. ChatGPT affiche déjà des informations sur de nombreuses entreprises ; une entreprise peut désormais prendre la main sur sa fiche (la « revendiquer »), à condition de prouver qu'elle en est bien la propriétaire ou la représentante. Elle peut alors corriger sa description, son logo et ses coordonnées (chaque modification est validée par OpenAI) et, si elle vend des produits, ajouter un catalogue avec prix et disponibilité. Ce catalogue est facultatif : une entreprise de services passe par le parcours « site web », et le formulaire prévoit aussi l'entreprise individuelle. Un tableau de bord indique les mentions, les vues de la fiche, les clics vers le site et les grands thèmes des conversations où l'entreprise apparaît, sans accès aux conversations elles-mêmes. Le service est gratuit au lancement ; les captures officielles (fiche, revendication, tableau de bord) sont reproduites dans l'article du Blog du Modérateur. Bémol : OpenAI ouvre la revendication « dans les pays où ChatGPT est disponible » sans citer la France nommément (« a priori incluse » selon le Blog du Modérateur et Abondance), et au moins une demande hors des États-Unis a été mise en liste d'attente le jour du lancement ; les « Business Agents », des assistants conversationnels de marque, sont réservés aux États-Unis.",
+   "impact": "Faites le test cette semaine : ouvrez Business Hub, tapez le nom de votre entreprise et regardez ce que ChatGPT en dit déjà ; si la description est fausse ou vague, revendiquez la fiche, c'est le réflexe qu'on a eu pour Google il y a dix ans. Les thèmes de conversation donnent enfin une idée des questions sur lesquelles vous êtes cité : croisez-les avec vos pages de contenu.",
+   "sources": [
+    [
+     "OpenAI, guide officiel (en anglais)",
+     "",
+     "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt"
+    ],
+    [
+     "Blog du Modérateur (captures officielles)",
+     "10 nov.",
+     "https://www.blogdumoderateur.com/chatgpt-lance-fiches-entreprises-statistiques-mentions-clics/"
+    ],
+    [
+     "Search Engine Journal (test complet)",
+     "12 nov.",
+     "https://www.searchenginejournal.com/submit-website-chatgpt/596785/"
+    ],
+    [
+     "VentureBeat",
+     "10 nov.",
+     "https://venturebeat.com/technology/openai-lets-you-claim-your-business-in-chatgpt-and-set-up-a-custom-agentic-ai-customer-sales-rep"
+    ],
+    [
+     "Abondance",
+     "11 nov.",
+     "https://www.abondance.com/20261111-3074128-business-hub-openai-chatgpt-lancement.html"
+    ]
+   ],
+   "chiffre": [
+    "10 nov.",
+    "lancement en bêta, gratuit"
+   ]
+  },
+  "google-hydrogen": {
+   "id": "google-hydrogen",
+   "themes": [
+    "Digital",
+    "IA"
+   ],
+   "titre": "Google change à la fois son classement et le modèle de sa recherche",
+   "mot": "SEO et GEO",
+   "resume": "Le 10 novembre, Google a lancé sa mise à jour principale de novembre (une « core update », révision générale de la façon dont il classe les pages), valable dans le monde entier et dans toutes les langues, avec un déploiement annoncé sur deux semaines au maximum. Le 12 novembre, Google a intégré son nouveau modèle Gemini 4 Hydrogen à la recherche : il comprend mieux les questions complexes, lance des recherches en parallèle sur des sous-thèmes pour faire ressortir davantage de liens, et donne des réponses plus visuelles (images, tableaux comparatifs). SEO ou GEO ? La mise à jour du 10 novembre porte sur le classement des résultats (le SEO) ; Google ne dit pas qu'elle modifie ses réponses IA. Hydrogen, lui, concerne directement ces réponses, donc le GEO (la visibilité dans les réponses des IA) : selon Search Engine Journal et Search Engine Roundtable, il devient le modèle par défaut d'AI Mode et sert pour les questions les plus complexes dans les AI Overviews, si bien que les sources citées peuvent changer. Bémol : Google ne dit pas quels critères de classement changent, et personne n'a encore publié de mesure sur les citations ; l'article de blog de Google ne mentionne pas les AI Overviews ; cette précision vient d'un message du responsable produit de la recherche chez Google sur X, rapporté par Search Engine Journal, qui ne dit pas quelles questions sont concernées.",
+   "impact": "Ne corrigez rien dans l'urgence : attendez la fin du déploiement (vers le 24 novembre), puis au moins une semaine, avant de comparer vos chiffres. Côté GEO, notez deux dates (12 novembre et fin du déploiement) et refaites vos tests : vos dix questions clés dans AI Mode et dans les résumés de Google, en notant si vous êtes cité.",
+   "sources": [
+    [
+     "Google",
+     "12 nov.",
+     "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    ],
+    [
+     "Google Search Status Dashboard",
+     "10 nov.",
+     "https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc"
+    ],
+    [
+     "Search Engine Journal",
+     "12 nov.",
+     "https://www.searchenginejournal.com/google-gemini-4-hydrogen-default-ai-mode/597096/"
+    ],
+    [
+     "Search Engine Roundtable",
+     "12 nov.",
+     "https://www.seroundtable.com/google-search-gemini-4-hydrogen-42526.html"
+    ]
+   ],
+   "chiffre": [
+    "10 et 12 nov.",
+    "mise à jour du classement, puis nouveau modèle"
+   ]
+  },
+  "linkedin-fil": {
+   "id": "linkedin-fil",
+   "themes": [
+    "Digital",
+    "Communication"
+   ],
+   "titre": "LinkedIn explique comment l'IA choisit les posts de votre fil",
+   "mot": "Fil LinkedIn",
+   "resume": "Sur son blog technique, LinkedIn présente « Profile Relevance », un modèle qui aide à choisir les publications affichées dans le fil. Une IA résume le profil public de chaque membre (poste, secteur, ancienneté, entreprise, lieu, formation, sujets de ses publications), puis mesure à quel point chaque post correspond à ce résumé, y compris quand l'auteur ne fait pas partie du réseau du lecteur. C'est LinkedIn qui change sa mécanique : les membres n'ont rien à activer. Sur ses tests, LinkedIn annonce +0,54 % de publications consultées, +0,94 % sur son indicateur de diffusion des posts et −18,8 % de publications masquées par les membres. Bémol : ce sont les mesures de LinkedIn sur ses propres tests, impossibles à vérifier de l'extérieur ; elles indiquent une tendance (un fil un peu plus pertinent), pas une promesse de visibilité pour vos publications.",
+   "impact": "LinkedIn ne donne pas de consigne ; notre lecture : puisque le modèle s'appuie sur le profil, un profil précis (poste, secteur, sujets traités) a toutes les chances d'aider vos publications à atteindre les bonnes personnes. Pour la page entreprise et les porte-parole, rester sur quelques sujets bien identifiés aide le fil à vous associer aux bons lecteurs.",
+   "sources": [
+    [
+     "LinkedIn Engineering",
+     "",
+     "https://www.linkedin.com/blog/engineering/feed/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin"
+    ],
+    [
+     "Social Media Today",
+     "9 nov.",
+     "https://www.socialmediatoday.com/news/linkedin-explains-its-improved-content-recommendation-system/874206/"
+    ],
+    [
+     "Siècle Digital",
+     "10 nov.",
+     "https://siecledigital.fr/2026/11/10/linkedin-devoile-comment-son-nouvel-algorithme-selectionne-les-publications-que-vous-voyez/"
+    ]
+   ],
+   "chiffre": [
+    "−18,8 %",
+    "de posts masqués lors des tests (LinkedIn)"
+   ]
+  },
+  "claude-outils": {
+   "id": "claude-outils",
+   "themes": [
+    "IA"
+   ],
+   "titre": "Claude ajoute un tableur, un tableau blanc et des tableaux de bord",
+   "mot": "Claude",
+   "resume": "Anthropic, l'entreprise qui développe l'assistant Claude, lance trois outils le 10 novembre. Claude Sheets (bêta) crée et modifie des tableurs avec onglets, formules et mise en forme, avec export en .xlsx ou CSV. Claude Whiteboards (bêta) est un tableau blanc partagé : Claude regroupe les idées par thème, en tire un planning avec responsables et dates, et peut transformer le tableau en document ou en présentation. Claude Data sort de bêta et construit des tableaux de bord mis à jour à partir de données connectées (entrepôt de données, CRM). Côté partage, tout le monde travaille en direct sur un tableau blanc ; on invite avec le bouton « Share », avec toute l'organisation ou des personnes choisies, et des personnes extérieures peuvent être invitées par e-mail si elles ont un compte Claude ; trois niveaux de droits : lecture, commentaire, modification. Ouvert à toutes les offres payantes ; dans les offres Enterprise, Sheets et Whiteboards sont désactivés par défaut. Bémol : selon le Blog du Modérateur, Anthropic reconnaît que Sheets ne propose pour l'instant que des fonctions de base.",
+   "impact": "Un atelier de lancement ou un bilan de campagne peut se faire à plusieurs sur un tableau blanc partagé qui sort directement un plan d'action avec responsables et dates. Un tableau de bord branché sur le CRM évite les copier-coller du reporting hebdomadaire ; à mettre en place avec la personne qui gère vos données.",
+   "sources": [
+    [
+     "Anthropic",
+     "10 nov.",
+     "https://claude.com/resources/articles/sheets-whiteboards-data"
+    ],
+    [
+     "Aide Claude, tableaux blancs",
+     "",
+     "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards"
+    ],
+    [
+     "Aide Claude, partage",
+     "",
+     "https://support.claude.com/en/articles/9547008-share-artifacts"
+    ],
+    [
+     "Blog du Modérateur",
+     "12 nov.",
+     "https://www.blogdumoderateur.com/anthropic-claude-sheets-whiteboards-data/"
+    ]
+   ],
+   "chiffre": [
+    "10 nov.",
+    "trois outils, sur toutes les offres payantes"
+   ]
+  },
+  "adobe-agents": {
+   "id": "adobe-agents",
+   "themes": [
+    "IA",
+    "Design"
+   ],
+   "titre": "Adobe installe des agents qui travaillent en arrière-plan",
+   "mot": "Adobe MAX",
+   "resume": "À sa conférence annuelle Adobe MAX (Miami Beach, 10-12 novembre), Adobe annonce des agents « toujours actifs » dans Firefly, sa suite d'IA générative : ils prennent en charge des tâches récurrentes en arrière-plan, comme classer des fichiers, contrôler la qualité ou préparer des contenus pour différents canaux. Un connecteur (MCP, un standard qui permet à un assistant IA de piloter un logiciel) doit permettre à des assistants extérieurs, comme ChatGPT ou Claude, de modifier des fichiers Photoshop, Illustrator, Premiere et After Effects en gardant calques et compositions modifiables. Adobe Brand Intelligence, qui contrôle le respect de la charte, arrive dans Photoshop, Illustrator et InDesign. Bémol : tout est en préversion ou en bêta ; Adobe ne donne pas de date, le Blog du Modérateur situe la bêta des agents et du connecteur début 2027.",
+   "impact": "Les déclinaisons (formats réseaux sociaux, bannières, versions par pays) sont les premières tâches visées : gardez la main sur la charte et la validation finale. Si votre agence ou votre graphiste travaille sous Adobe, demandez dès maintenant comment ces agents s'intégreront à vos circuits de validation en 2027.",
+   "sources": [
+    [
+     "Adobe",
+     "10 nov.",
+     "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity"
+    ],
+    [
+     "TechCrunch",
+     "10 nov.",
+     "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/"
+    ],
+    [
+     "Blog du Modérateur",
+     "10 nov.",
+     "https://www.blogdumoderateur.com/principales-annonces-adobe-max-2026/"
+    ]
+   ],
+   "chiffre": [
+    "10 nov.",
+    "annonces en préversion, bêta début 2027"
+   ]
+  }
+ },
+ "metier": [
+  {
+   "theme": "Marketing",
+   "chiffre": "+3,2 %",
+   "titre": "Salons professionnels : plus d'exposants, pas plus de visiteurs",
+   "image": {
+    "src": "assets/img/007-salons.jpg",
+    "alt": "Grand hall lumineux à l'architecture blanche, traversé par de nombreux visiteurs",
+    "style": "photo"
+   },
+   "texte": "Selon l'Observatoire de l'Unimev (l'union des métiers de l'événement), repris par CB News le 12 novembre, les salons professionnels comptent sur les neuf premiers mois de 2026 3,2 % d'exposants et 4,2 % de surface en plus, pour des visites stables (−0,1 %). Tous événements confondus, les visites reculent de 5,1 %, et de 6,3 % pour les salons grand public. En Île-de-France, le baromètre de la CCI Paris Île-de-France donne, pour les salons professionnels, +5,0 % d'exposants et +1,6 % de visiteurs. Bémol : les deux baromètres n'ont pas le même périmètre (France entière ou Île-de-France, visites ou visiteurs).",
+   "impact": "Un stand ne remplit plus l'agenda tout seul : les rendez-vous se préparent avant le salon (invitations ciblées, prise de rendez-vous en ligne, contenu qui donne envie de passer). Avec plus d'exposants pour un public stable, la différence se joue sur la qualité des échanges et le suivi des contacts dans les jours qui suivent.",
+   "sources": [
+    [
+     "CB News",
+     "12 nov.",
+     "https://www.cbnews.fr/etudes/salons-les-exposants-progressent-les-visiteurs-se-font-plus-rares"
+    ],
+    [
+     "CCI Paris Île-de-France (PDF)",
+     "nov.",
+     "https://www.cci-paris-idf.fr/sites/default/files/2026-11/Barom%C3%A8tre%20activit%C3%A9%20salons%209%20mois%202026%20.pdf"
+    ]
+   ]
+  },
+  {
+   "theme": "Communication",
+   "chiffre": "1872",
+   "titre": "Belgrano confie sa campagne corporate à une peintre",
+   "image": {
+    "src": "assets/img/007-belgrano.jpg",
+    "alt": "Éventail de nuanciers verts et terre, pots de peinture et pinceau sur une nappe en lin",
+    "style": "photo"
+   },
+   "texte": "Compagnie Chargeurs Invest, groupe coté qui se recentre sur le luxe, la culture et les technologies avancées, avait annoncé le 10 septembre son nouveau nom, Belgrano, et sa signature « Architect of Rarity » (annonce plus ancienne que ce numéro). Le nom, recommandé par l'agence Idealist, reprend celui du premier navire de la Compagnie des Chargeurs Réunis, qui ouvrit en 1872 la ligne France–Amérique du Sud. CB News détaille le 9 novembre la campagne, diffusée surtout en presse magazine : elle repose sur une œuvre originale de la peintre Marguerite Wibaux, « Néréides ». Le PDG explique avoir confié « le geste créatif de notre campagne de communication à une artiste plutôt qu'à une image de synthèse ». Surtout luxe, mais c'est un vrai cas de plateforme de marque corporate. Bémol : une seule source pour la campagne.",
+   "impact": "Un changement de nom s'appuie mieux sur une histoire vraie de l'entreprise : c'est elle qui rend la nouvelle marque crédible. Une création signée par une personne identifiée devient un argument en soi, au moment où les visuels générés se multiplient.",
+   "sources": [
+    [
+     "Belgrano, communiqué",
+     "10 sept.",
+     "https://www.webdisclosure.com/press-release/epa-bgo-2026-h1-results-and-new-identity-F486SqGjGgj"
+    ],
+    [
+     "CB News",
+     "9 nov.",
+     "https://www.cbnews.fr/creation/compagnie-chargeurs-invest-devient-belgrano-fait-savoir"
+    ]
+   ]
+  }
+ ],
+ "tendance": "La visibilité devient un travail d'entretien. Les assistants IA et les moteurs ne se contentent plus de lister des pages : ils résument, recommandent et choisissent selon le profil de chacun. Avec 17 millions de Français qui utilisent chaque jour une IA conversationnelle, ces nouveaux points d'entrée comptent, même s'ils restent loin derrière les réseaux sociaux en temps passé. Pour une équipe marketing B2B, la présence en ligne se gère désormais comme une fiche produit : la revendiquer, la vérifier, la mettre à jour, la mesurer, sur chaque plateforme. Ce qui reste rare, et donc précieux, c'est ce que ces outils ne fabriquent pas : la rencontre sur un salon, la création signée, une marque ancrée dans une histoire vraie."
+}

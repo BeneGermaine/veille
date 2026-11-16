@@ -327,5 +327,9 @@
    ]
   }
  ],
- "tendance": "La visibilité devient un travail d'entretien. Les assistants IA et les moteurs ne se contentent plus de lister des pages : ils résument, recommandent et choisissent selon le profil de chacun. Avec 17 millions de Français qui utilisent chaque jour une IA conversationnelle, ces nouveaux points d'entrée comptent, même s'ils restent loin derrière les réseaux sociaux en temps passé. Pour une équipe marketing B2B, la présence en ligne se gère désormais comme une fiche produit : la revendiquer, la vérifier, la mettre à jour, la mesurer, sur chaque plateforme. Ce qui reste rare, et donc précieux, c'est ce que ces outils ne fabriquent pas : la rencontre sur un salon, la création signée, une marque ancrée dans une histoire vraie."
+ "tendance": "La visibilité devient un travail d'entretien. Les assistants IA et les moteurs ne se contentent plus de lister des pages : ils résument, recommandent et choisissent selon le profil de chacun. Avec 17 millions de Français qui utilisent chaque jour une IA conversationnelle, ces nouveaux points d'entrée comptent, même s'ils restent loin derrière les réseaux sociaux en temps passé. Pour une équipe marketing B2B, la présence en ligne se gère désormais comme une fiche produit : la revendiquer, la vérifier, la mettre à jour, la mesurer, sur chaque plateforme. Ce qui reste rare, et donc précieux, c'est ce que ces outils ne fabriquent pas : la rencontre sur un salon, la création signée, une marque ancrée dans une histoire vraie.",
+ "email": {
+  "preheader": "Fiches entreprises dans ChatGPT : les 6 étapes pour revendiquer la vôtre. Et pourquoi une marque forte s'y lit mieux.",
+  "question": "Avez-vous déjà regardé ce que ChatGPT dit de votre entreprise ?"
+ }
 }

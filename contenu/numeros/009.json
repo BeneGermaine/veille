@@ -17,8 +17,8 @@
  ],
  "image": {
   "src": "assets/img/009-une.jpg",
-  "alt": "Une touche grise marquée d'une loupe, au centre de carreaux blancs, gris et transparents posés sur un tissu clair",
-  "style": "photo"
+  "alt": "Visuel : une grille de carrés gris identiques, et un seul carré rouge, penché, qui ressort",
+  "style": "collage"
  },
  "chiffres_cles": [
   {
@@ -318,5 +318,9 @@
    ]
   }
  ],
- "tendance": "La préférence se construit avant le clic. Les résumés IA de Google réduisent les clics, les agents commencent à visiter les sites à la place des internautes, et les marketeurs s'attendent à ce que la recherche de fournisseurs soit de plus en plus déléguée. Le site reste la preuve, mais il n'est plus le premier contact : l'acheteur, ou son agent, arrive avec une idée déjà faite. Ce qui fait choisir une entreprise B2B se joue donc en amont : une marque claire, une architecture d'offre lisible, des contenus qui démontrent, une réputation qui précède la visite. Côté outils, les équipes peuvent désormais fabriquer elles-mêmes leurs petits outils ; côté règles, les PME gagnent un peu d'air sur le RGPD. Mais le fond ne change pas : on choisit une entreprise qu'on comprend et à qui l'on fait confiance."
+ "tendance": "La préférence se construit avant le clic. Les résumés IA de Google réduisent les clics, les agents commencent à visiter les sites à la place des internautes, et les marketeurs s'attendent à ce que la recherche de fournisseurs soit de plus en plus déléguée. Le site reste la preuve, mais il n'est plus le premier contact : l'acheteur, ou son agent, arrive avec une idée déjà faite. Ce qui fait choisir une entreprise B2B se joue donc en amont : une marque claire, une architecture d'offre lisible, des contenus qui démontrent, une réputation qui précède la visite. Côté outils, les équipes peuvent désormais fabriquer elles-mêmes leurs petits outils ; côté règles, les PME gagnent un peu d'air sur le RGPD. Mais le fond ne change pas : on choisit une entreprise qu'on comprend et à qui l'on fait confiance.",
+ "email": {
+  "preheader": "Moins de clics, plus d'agents : votre marque se joue désormais avant la visite du site.",
+  "question": "Savez-vous quelles pages de votre site ont perdu des clics depuis cet été ?"
+ }
 }

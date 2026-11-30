@@ -1,0 +1,322 @@
+{
+ "numero": 9,
+ "slug": "009",
+ "lundi": "2026-11-30",
+ "label": "Lundi 30 novembre 2026",
+ "titre": "Avant d'être visitée, une marque doit être choisie.",
+ "chapo": [
+  "Les résumés IA de Google font baisser les clics en France, Google explique comment laisser entrer ses agents qui naviguent à la place des internautes, et la majorité des marketeurs s'attendent à ce que leurs clients confient leurs recherches à ces agents.",
+  "Pour une entreprise B2B, la visite du site n'est plus le premier contact : la préférence se construit avant, dans ce que les moteurs, les IA et les acheteurs savent déjà d'elle."
+ ],
+ "themes": [
+  "IA",
+  "Digital",
+  "Marketing",
+  "Communication",
+  "Design"
+ ],
+ "image": {
+  "src": "assets/img/009-une.jpg",
+  "alt": "Une touche grise marquée d'une loupe, au centre de carreaux blancs, gris et transparents posés sur un tissu clair",
+  "style": "photo"
+ },
+ "chiffres_cles": [
+  {
+   "chiffre": "−22,4 %",
+   "texte": "baisse du taux de clic des mots-clés français qui affichent un résumé IA de Google, entre juin et octobre 2026 (de 2,53 % à 1,964 %) ; étude d'Ahrefs, éditeur d'outils SEO, sur ses propres données",
+   "source": "Ahrefs, 26 nov.",
+   "url": "https://ahrefs.com/fr/blog/etude-ctr-aio-france-3-mois/"
+  },
+  {
+   "chiffre": "69 %",
+   "texte": "des responsables marketing pensent que leurs clients utiliseront des agents IA pour rechercher des produits d'ici trois ans ; 8 % envisagent une délégation complète de l'achat (enquête mondiale WARC auprès de plus de 1 000 marketeurs)",
+   "source": "CB News, 11 nov.",
+   "url": "https://www.cbnews.fr/node/104362"
+  },
+  {
+   "chiffre": "1 000 salariés",
+   "texte": "le nouveau seuil sous lequel une entreprise ne serait plus obligée de tenir un registre RGPD, sauf traitements à risque (texte voté par le Parlement européen le 24 novembre, pas encore en vigueur)",
+   "source": "Siècle Digital, 26 nov.",
+   "url": "https://siecledigital.fr/2026/11/26/rgpd-une-importante-simplification-administrative-se-profile-pour-les-entreprises/"
+  },
+  {
+   "chiffre": "6 %",
+   "texte": "des entreprises envisagent de recruter au moins un cadre au 4e trimestre 2026, le niveau le plus bas depuis la création de l'indicateur en 2020 (8 % des PME) ; baromètre publié le 17 novembre",
+   "source": "Apec, 17 nov.",
+   "url": "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/barometre-apec-4e-trimestre-2026.html"
+  }
+ ],
+ "regard": {
+  "texte": "Moins de clics ne veut pas dire moins de marque, au contraire. Quand un résumé ou un agent fait le premier tri, il ne retient que ce qui est clair, écrit et prouvé : une offre lisible, des références, une façon de faire qu'on reconnaît. C'est exactement le travail d'une plateforme de marque et d'une ligne éditoriale tenue dans la durée. Le site n'est plus la vitrine où l'on découvre une entreprise, c'est l'endroit où l'on vérifie ce qu'on a déjà entendu d'elle. Pour une équipe B2B, la priorité de 2027 n'est pas de produire plus de pages, mais de rendre chaque contenu plus démonstratif et plus signé.",
+  "statut": "valide"
+ },
+ "etapes": [
+  {
+   "id": "clics",
+   "titre": "Des clics qui se raréfient",
+   "faits": [
+    "ahrefs-clics"
+   ],
+   "image": {
+    "src": "assets/img/009-clics.jpg",
+    "alt": "Schéma : taux de clic des mots-clés français avec résumé IA de Google, juin et octobre 2026, −22,4 %",
+    "style": "collage"
+   },
+   "encart": {
+    "titre": "Comment faire",
+    "texte": "Où : Google Search Console, menu Performances > Résultats de recherche. Comparez juin et octobre 2026, onglet « Pages », colonnes clics, impressions et CTR. Qui : la personne qui a accès à la Search Console du site (agence web, webmaster ou vous). À regarder : les pages qui gardent leurs impressions mais perdent des clics. Ce sont souvent des pages de réponse (guides, définitions) : la réponse est désormais donnée par Google. À faire : renforcer ce que le résumé ne peut pas donner (cas clients, chiffres propres, méthode, contact direct) et soigner les pages d'offre, moins touchées."
+   }
+  },
+  {
+   "id": "agents",
+   "titre": "Des agents qui visitent à votre place",
+   "faits": [
+    "google-agent",
+    "warc-agents"
+   ],
+   "image": {
+    "src": "assets/img/009-agents.jpg",
+    "alt": "Petit robot blanc aux reflets bleus, vu de trois quarts, sur un fond de lignes lumineuses bleues",
+    "style": "photo"
+   },
+   "encart": {
+    "titre": "Comment faire",
+    "texte": "Qui : votre hébergeur, votre agence web ou la personne qui gère la sécurité du site. Envoyez-leur le guide officiel de Google (lien dans les sources). À vérifier : que vos formulaires (demande de devis, contact, téléchargement de livre blanc, prise de rendez-vous) ne bloquent pas les requêtes vérifiées de Google-Agent par un CAPTCHA. Entreprises de services sans catalogue : le parcours clé est la demande de contact ou de rendez-vous ; c'est lui qu'il faut tester en priorité. Pas de captures officielles : le guide est technique, en anglais."
+   }
+  },
+  {
+   "id": "outils",
+   "titre": "Des outils maison à portée d'équipe",
+   "faits": [
+    "claude-apps"
+   ],
+   "image": {
+    "src": "assets/img/009-outils.jpg",
+    "alt": "Bureau de nuit éclairé de bleu et de rouge, écrans de code flous, clavier et petite plante",
+    "style": "photo"
+   },
+   "encart": {
+    "titre": "Comment faire",
+    "texte": "Installer un mini-outil : mettre à jour l'application Claude sur Mac ou Windows, ouvrir l'artefact, puis menu Partager > « Install as app ». Rien à empaqueter, pas de clé technique. Qui : toutes les offres, en bêta. Offre Team : activé par défaut (l'accès complet à l'ordinateur reste désactivé). Offre Enterprise : un administrateur doit l'activer. Droits : trois niveaux par application (comme un navigateur ; fonctions comme les notifications ; accès complet aux fichiers). L'accès complet n'est possible que pour vos propres applications ou, en Team et Enterprise, celles créées par des collègues ; Claude redemande l'autorisation après chaque mise à jour. Partage : l'aide indique qu'on peut partager l'application, sans détailler la procédure. Skills des connecteurs : rien à installer en Pro, Max et Ultra ; en Team, un administrateur doit activer l'option ; Enterprise « bientôt ». Guides officiels (avec une vidéo de démonstration) : liens dans les sources."
+   }
+  },
+  {
+   "id": "rgpd",
+   "titre": "Des obligations allégées pour les PME",
+   "faits": [
+    "rgpd-registre"
+   ],
+   "image": {
+    "src": "assets/img/009-rgpd.jpg",
+    "alt": "Salle de réunion vitrée et vide dans un bureau clair, table en bois, chaises grises et plante",
+    "style": "photo"
+   }
+  }
+ ],
+ "faits": {
+  "ahrefs-clics": {
+   "id": "ahrefs-clics",
+   "themes": [
+    "Digital",
+    "IA"
+   ],
+   "titre": "En France, les résumés IA de Google font baisser les clics de 22,4 %",
+   "mot": "Résumés IA",
+   "resume": "Ahrefs, éditeur d'outils SEO, a comparé le taux de clic de 31 612 mots-clés français entre juin et octobre 2026, soit les trois premiers mois après l'arrivée des résumés IA de Google (AI Overviews) en France, le 22 juillet. Les mots-clés qui affichent un résumé perdent 22,4 % de taux de clic (de 2,53 % à 1,964 %), quand ceux qui n'en affichent pas gagnent 2,6 %. Une fois cet écart pris en compte, Ahrefs estime l'effet net à −24,4 %. Même la première position est touchée : son taux de clic passe de 11,06 % à 8,69 %. Les questions d'information perdent environ 25 % en net, les recherches commerciales et transactionnelles environ 20 %. Nuance utile : selon une étude Wysistat sur 168 sites de presse, rapportée par Siècle Digital, les résumés IA n'expliqueraient que 11 % de la baisse de trafic des sites en recul, loin derrière Google Discover (un tiers). SEO ou GEO ? Ce fait relève du SEO : il mesure les clics depuis les résultats de recherche classiques, que les résumés IA font baisser. Le GEO, lui, consiste à être cité dans le résumé lui-même ; l'étude ne le mesure pas. Bémol : chiffres d'Ahrefs sur ses propres données, qui vend des outils SEO ; l'effet net est une estimation qui suppose que les deux groupes de mots-clés auraient évolué pareil. L'étude Wysistat porte sur la presse, pas sur les sites B2B, et ses résultats détaillés ne sont annoncés que pour le 2 décembre.",
+   "impact": "Le trafic organique n'est plus un bon indicateur seul : suivez aussi les demandes de contact et la part de visiteurs qui arrivent directement sur vos pages d'offre. Les contenus « qui répondent à une question » rapportent moins de visites ; les contenus « qui prouvent » (cas, données, avis signés) gardent leur valeur.",
+   "sources": [
+    [
+     "Ahrefs",
+     "26 nov.",
+     "https://ahrefs.com/fr/blog/etude-ctr-aio-france-3-mois/"
+    ],
+    [
+     "Blog du Modérateur",
+     "26 nov.",
+     "https://www.blogdumoderateur.com/depuis-arrivee-ai-overviews-taux-clics-recule-22-pourcent-france/"
+    ],
+    [
+     "Siècle Digital",
+     "26 nov.",
+     "https://siecledigital.fr/2026/11/26/google-ai-overviews-ne-serait-pas-le-principal-responsable-de-la-chute-du-trafic-des-medias/"
+    ]
+   ],
+   "chiffre": [
+    "−22,4 %",
+    "de taux de clic avec résumé IA (France)"
+   ]
+  },
+  "google-agent": {
+   "id": "google-agent",
+   "themes": [
+    "Digital",
+    "IA"
+   ],
+   "titre": "Google explique comment laisser entrer ses agents IA sur votre site",
+   "mot": "Google-Agent",
+   "resume": "Google a publié un guide pour autoriser « Google-Agent », le nom des agents IA hébergés par Google qui naviguent sur le web et font des actions à la demande d'un internaute : utiliser la recherche d'un site, filtrer des résultats, remplir un panier, réserver. Contrairement au robot qui indexe les pages, ces agents agissent. Google recommande de laisser passer ses requêtes vérifiées dans les outils de sécurité du site (réseau de diffusion, pare-feu, anti-robots), sans leur imposer de CAPTCHA ni de test, de placer cette autorisation avant les blocages généraux, de couvrir tout le parcours et pas seulement la page d'accueil, et de tenir à jour la liste des adresses IP publiée par Google. Le guide a été mis en ligne le 17 novembre et relayé en France le 25 novembre ; Google-Agent avait déjà été évoqué en mars. SEO ou GEO ? Ni l'un ni l'autre au sens strict : il ne s'agit pas de classement ni de citation, mais de savoir si un agent peut utiliser votre site pour le compte d'un acheteur. Bémol : selon le Blog du Modérateur, ces agents ne suivent généralement pas le fichier robots.txt ; la page de Google ne le dit pas. Google ne donne aucun chiffre sur le nombre de visites d'agents.",
+   "impact": "Un acheteur pourra demander à un agent de comparer des prestataires et de prendre contact : si votre formulaire bloque l'agent, vous sortez de la comparaison sans le savoir. À ajouter à la liste de contrôle du site, au même titre que la vitesse et l'accessibilité.",
+   "sources": [
+    [
+     "Google (guide en anglais)",
+     "17 nov.",
+     "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent"
+    ],
+    [
+     "Search Engine Roundtable",
+     "17 nov.",
+     "https://seroundtable.com/google-agent-bot-42559.html"
+    ],
+    [
+     "Blog du Modérateur",
+     "25 nov.",
+     "https://www.blogdumoderateur.com/google-agent-comment-eviter-bloquer-agent-ia-site/"
+    ]
+   ],
+   "chiffre": [
+    "17 nov.",
+    "guide officiel mis en ligne"
+   ]
+  },
+  "warc-agents": {
+   "id": "warc-agents",
+   "themes": [
+    "Marketing",
+    "IA"
+   ],
+   "titre": "69 % des marketeurs s'attendent à ce que leurs clients cherchent avec des agents IA",
+   "mot": "Délégation",
+   "resume": "Le Marketer's Toolkit 2027 de WARC (société d'études et d'analyses du marketing), enquête auprès de plus de 1 000 responsables marketing dans le monde menée en septembre et octobre 2026, a été publié mi-novembre et repris en France par Comarketing-News le 23 novembre. 69 % des répondants pensent que leurs clients utiliseront des agents IA pour rechercher des produits dans les trois prochaines années, mais seuls 8 % envisagent que l'achat lui-même soit entièrement délégué. WARC parle d'une « économie de la délégation », où la préférence de marque comptera autant que l'optimisation technique. Le moral est en baisse : 46 % des marketeurs anticipent une amélioration de leur activité en 2027, environ 20 points de moins qu'il y a trois ans. Les investissements publicitaires mondiaux devraient pourtant progresser de 8,4 % en 2027, à 1 460 milliards de dollars. Bémol : rapport complet réservé aux abonnés de WARC ; chiffres repris de CB News et Comarketing-News, concordants. Enquête déclarative et mondiale, sans distinction B2B.",
+   "impact": "Si un agent fait la première sélection, il s'appuie sur ce qui est écrit et vérifiable : offre claire, références, prix ou fourchettes, preuves. Les pages floues risquent de ne pas passer le premier tri. La décision finale reste humaine (8 % seulement envisagent une délégation complète) : la marque doit encore convaincre une personne au moment du choix.",
+   "sources": [
+    [
+     "CB News",
+     "11 nov.",
+     "https://www.cbnews.fr/node/104362"
+    ],
+    [
+     "Comarketing-News",
+     "23 nov.",
+     "https://comarketing-news.fr/marketing-5-tendances-qui-vont-impacter-les-strategies-en-2027/"
+    ],
+    [
+     "WARC (accès abonnés)",
+     "nov.",
+     "https://www.warc.com/article/the-marketers-toolkit-2027-4288c659f02c4ed2857a1732d311eeb1"
+    ]
+   ],
+   "chiffre": [
+    "69 %",
+    "des marketeurs, d'ici trois ans"
+   ]
+  },
+  "claude-apps": {
+   "id": "claude-apps",
+   "themes": [
+    "IA"
+   ],
+   "titre": "Claude transforme un mini-outil en application de bureau, et vos logiciels lui livrent leur mode d'emploi",
+   "mot": "Outils maison",
+   "resume": "Anthropic, l'entreprise qui développe l'assistant Claude, a annoncé deux nouveautés le 24 novembre. D'abord, un « artefact » (un petit outil, une page ou un tableau de bord créé dans la conversation) peut désormais être installé comme une application sur Mac ou Windows, avec sa propre icône et sa propre fenêtre. Il peut utiliser Claude et les connecteurs (agenda, messagerie…), se met à jour tout seul quand l'artefact est modifié, et ses demandes comptent dans les limites de l'abonnement. C'est une bêta, ouverte progressivement à toutes les offres. Ensuite, les connecteurs (les liens entre Claude et d'autres logiciels) peuvent fournir à Claude leurs propres « skills », des modes d'emploi qui se chargent seulement quand il en a besoin : Anthropic cite HubSpot, Shopify ou Atlassian. Un connecteur peut aussi demander une confirmation avant une action sensible. Bémol : bêta ; certaines créations ne peuvent pas être installées (documents, présentations et tableurs Claude). Anthropic ne vérifie pas les applications avant installation.",
+   "impact": "Un calendrier éditorial, un calculateur de devis ou un tableau de suivi des leads créé en une conversation peut devenir un outil de bureau partagé, sans développeur. Si votre CRM propose un connecteur avec ses skills, l'assistant suit la méthode de l'éditeur plutôt que d'improviser.",
+   "sources": [
+    [
+     "Anthropic, installer comme application",
+     "24 nov.",
+     "https://claude.com/fr/resources/articles/install-as-app"
+    ],
+    [
+     "Anthropic, skills via les connecteurs",
+     "24 nov.",
+     "https://claude.com/fr/resources/articles/skills-over-mcp-tasks-and-more"
+    ],
+    [
+     "Blog du Modérateur",
+     "26 nov.",
+     "https://www.blogdumoderateur.com/claude-permet-transformer-artefact-application-mac-windows/"
+    ],
+    [
+     "Blog du Modérateur",
+     "27 nov.",
+     "https://www.blogdumoderateur.com/claude-serveurs-mcp-livrer-skills-gerer-taches-longues/"
+    ]
+   ],
+   "chiffre": [
+    "24 nov.",
+    "bêta, toutes les offres"
+   ]
+  },
+  "rgpd-registre": {
+   "id": "rgpd-registre",
+   "themes": [
+    "Digital"
+   ],
+   "titre": "Plus de registre RGPD obligatoire sous 1 000 salariés, sauf traitements à risque",
+   "mot": "RGPD",
+   "resume": "Le Parlement européen a adopté le 24 novembre, par 572 voix pour, 44 contre et 42 abstentions, le règlement « Omnibus IV », proposé par la Commission en mai 2025. Il relève de 250 à 1 000 salariés le seuil à partir duquel une entreprise doit tenir un registre des traitements de données personnelles (article 30 du RGPD), et supprime la condition qui obligeait jusqu'ici la plupart des PME à le tenir dès qu'elles traitaient des données régulièrement (paie, fichier clients). Le registre reste exigé, pour les activités concernées, en cas de traitements à risque élevé et pour les entreprises dont le cœur de métier est le suivi de personnes à grande échelle ; les lignes directrices européennes citent la publicité comportementale, le retargeting par e-mail et les programmes de fidélité. Les entreprises exemptées doivent toujours prouver leur conformité et répondre aux demandes d'accès. Le texte crée aussi une catégorie d'entreprises, les « small mid-caps » (moins de 1 000 salariés). Bémol : pas encore en vigueur. Les États membres doivent adopter formellement le texte, qui entrera en vigueur 20 jours après sa publication au Journal officiel de l'Union : aucune date n'est annoncée. Ce n'est pas un avis juridique : à valider avec votre DPO ou votre conseil.",
+   "impact": "Moins de paperasse pour une PME, mais pas moins de règles : consentement, droits des personnes et sécurité des fichiers de prospects restent dus. Si vous faites du retargeting par e-mail ou du suivi comportemental à grande échelle, le registre reste obligatoire pour ces traitements.",
+   "sources": [
+    [
+     "Blog du Modérateur",
+     "26 nov.",
+     "https://www.blogdumoderateur.com/entreprises-moins-1000-salaries-dispensees-registre-rgpd/"
+    ],
+    [
+     "Siècle Digital",
+     "26 nov.",
+     "https://siecledigital.fr/2026/11/26/rgpd-une-importante-simplification-administrative-se-profile-pour-les-entreprises/"
+    ],
+    [
+     "Parlement européen (EPRS)",
+     "Omnibus IV",
+     "https://research.europarl.europa.eu/EPRS_ATA(2026)797040"
+    ]
+   ],
+   "chiffre": [
+    "1 000",
+    "salariés : nouveau seuil du registre"
+   ]
+  }
+ },
+ "metier": [
+  {
+   "theme": "Marketing",
+   "chiffre": "22 000",
+   "titre": "PayFit fait de la responsable RH l'héroïne de sa campagne",
+   "image": {
+    "src": "assets/img/009-payfit.jpg",
+    "alt": "Une file de petites figurines en jouet, casques et tenues de travail, qui se tiennent l'épaule",
+    "style": "photo"
+   },
+   "texte": "PayFit, éditeur français de logiciel de paie qui revendique 22 000 entreprises clientes, lance avec l'agence Steve une campagne internationale (France, Royaume-Uni, Espagne) qui met en scène Florence, responsable RH, en héroïne de film d'action face aux départs, embauches, arrêts maladie et congés parentaux. L'objectif : faire passer PayFit de « simple logiciel » à « partenaire paie et RH ». Le dispositif français comprend un film de 45 secondes décliné en 20 et 6 secondes pour la vidéo en ligne, de la radio (BFM Business, RTL, Europe 1) et la presse professionnelle RH ; les formats en anglais et en espagnol seront diffusés à partir de début janvier. La directrice marketing de PayFit explique que « l'humour crée de la connivence autour d'un quotidien qu'ils reconnaissent ». La production mêle prises de vues réelles en studio et animation par IA. Bémol : une seule source.",
+   "impact": "Un repositionnement passe par un récit : mettre en scène le quotidien du client, plutôt que les fonctions du produit. L'humour a sa place en B2B quand il part d'une réalité que la cible reconnaît.",
+   "sources": [
+    [
+     "e-marketing.fr",
+     "27 nov.",
+     "https://www.e-marketing.fr/marques-1296/strategie-de-marque-2250/campagne-payfit-lagence-steve-transforme-la-gestion-rh-en-blockbuster-177069"
+    ]
+   ]
+  },
+  {
+   "theme": "Design",
+   "chiffre": "6",
+   "titre": "BETC réunit design et publicité dans un Brand Studio",
+   "image": {
+    "src": "assets/img/009-betc.jpg",
+    "alt": "Dégradé fluide rose, orange et crème, au grain léger",
+    "style": "collage"
+   },
+   "texte": "L'agence BETC donne son nom et sa forme définitive à son Brand Studio, une équipe de design intégrée à l'agence créative, lancée il y a plus d'un an et codirigée par Maud Mulder (création) et Maëlys Truet (stratégie et opérations). Le principe : faire travailler design et publicité ensemble plutôt que séparément. L'offre couvre six domaines, activables séparément ou ensemble : stratégie de marque, architecture de marque, identité, expression, langage et supports. Parmi les clients cités figurent des marques B2B comme Geodis (logistique) ou Airports of Morocco. Bémol : une seule source.",
+   "impact": "Les six domaines forment une bonne grille d'audit de votre propre marque : lequel est écrit, lequel est flou ? Identité visuelle et campagnes gagnent à être pensées ensemble : une campagne qui ne respecte pas la marque l'affaiblit.",
+   "sources": [
+    [
+     "e-marketing.fr",
+     "27 nov.",
+     "https://www.e-marketing.fr/agences-1089/betc-devoile-son-brand-studio-177095"
+    ]
+   ]
+  }
+ ],
+ "tendance": "La préférence se construit avant le clic. Les résumés IA de Google réduisent les clics, les agents commencent à visiter les sites à la place des internautes, et les marketeurs s'attendent à ce que la recherche de fournisseurs soit de plus en plus déléguée. Le site reste la preuve, mais il n'est plus le premier contact : l'acheteur, ou son agent, arrive avec une idée déjà faite. Ce qui fait choisir une entreprise B2B se joue donc en amont : une marque claire, une architecture d'offre lisible, des contenus qui démontrent, une réputation qui précède la visite. Côté outils, les équipes peuvent désormais fabriquer elles-mêmes leurs petits outils ; côté règles, les PME gagnent un peu d'air sur le RGPD. Mais le fond ne change pas : on choisit une entreprise qu'on comprend et à qui l'on fait confiance."
+}

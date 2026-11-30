@@ -11,6 +11,8 @@ import json, html, pathlib, sys, datetime, unicodedata
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://benegermaine.github.io/veille/"
 AUTEUR = "Bénédicte Lallement"
+import hashlib as _h
+CSSV = _h.md5(open(__import__("os").path.join(__import__("os").path.dirname(__file__),"..","assets","style.css"),"rb").read()).hexdigest()[:8]
 CALENDLY = "https://calendly.com/benelallement/decouverte-projet"
 LINKEDIN = "https://www.linkedin.com/in/benedicte-lallement"
 MAIL = "benelallement@gmail.com"
@@ -60,7 +62,7 @@ def tete(titre, description, chemin, image=None, base=""):
 <link rel="canonical" href="{SITE}{chemin}">
 <meta property="og:type" content="article"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Béné Germaine · la veille du lundi de {AUTEUR}">
 <meta property="og:title" content="{e(titre)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{SITE}{chemin}">{og}
-{FONTS}<link rel="stylesheet" href="{base}assets/style.css"><link rel="icon" href="{base}assets/favicon.svg" type="image/svg+xml"></head><body>'''
+{FONTS}<link rel="stylesheet" href="{base}assets/style.css?v={CSSV}"><link rel="icon" href="{base}assets/favicon.svg" type="image/svg+xml"></head><body>'''
 
 
 def barre(base, actif):

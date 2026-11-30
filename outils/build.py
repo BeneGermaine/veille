@@ -11,6 +11,9 @@ import json, html, pathlib, sys, datetime, unicodedata
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://benegermaine.github.io/veille/"
 AUTEUR = "Bénédicte Lallement"
+CALENDLY = "https://calendly.com/benelallement/decouverte-projet"
+LINKEDIN = "https://www.linkedin.com/in/benedicte-lallement"
+MAIL = "benelallement@gmail.com"
 # Avant le lancement officiel : on demande aux moteurs de recherche de ne pas indexer le site. Mettre "" le jour du lancement.
 ROBOTS = ""  # site ouvert à l'indexation depuis le 19 octobre 2026
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap">'
@@ -65,7 +68,7 @@ def barre(base, actif):
         cur = ' aria-current="page"' if cle == actif else ""
         return f'<a href="{base}{href}"{cur}{(" class=" + chr(34) + cls + chr(34)) if cls else ""}>{txt}</a>'
     return f'''<header class="site wrap"><div class="max"><a class="logo" href="{base}index.html" aria-label="Béné Germaine, la veille du lundi de {AUTEUR} : accueil"><span class="l-bene">Béné</span><span class="l-wm"><span class="gsq">G</span>ermaine<span class="pt">.</span></span></a>
-<nav aria-label="Navigation du site">{l("index.html","Dernier numéro","index")}{l("archives.html","Archives","archives")}{l("livre-blanc.html","Le livre blanc","lb")}</nav></div></header>'''
+<nav aria-label="Navigation du site">{l("qui-suis-je.html","Qui suis-je","qui")}{l("archives.html","Archives","archives")}{l("livre-blanc.html","Le livre blanc","lb")}</nav></div></header>'''
 
 
 def pied(base):
@@ -162,8 +165,74 @@ def page_numero(n, prec, suiv, base):
 <div class="wrap"><div class="max"><nav class="sommaire" aria-labelledby="t-som"><h2 id="t-som">Au sommaire</h2><ol>{sommaire}</ol></nav></div></div>
 <section class="chiffres wrap" aria-labelledby="t-k" style="margin-top:clamp(48px,7vw,88px)"><div class="max"><h2 id="t-k">Les chiffres à retenir</h2><div class="kgrid">{cles}</div></div></section>
 {"".join(et)}
-{outils}{metier}{ctx}{tend}{regard}{aussi}
+{outils}{metier}{ctx}{tend}{regard}{aussi}{encart_auteur(base)}
 <nav class="pager wrap" aria-label="Numéros"><div class="max">{p}{s}</div></nav>'''
+
+
+def encart_auteur(base):
+    """Petit encadré « Qui écrit cette veille ? » en fin de numéro."""
+    return (f'<aside class="auteur wrap" aria-labelledby="t-aut"><div class="max auteur-in">'
+            f'<img src="{base}assets/img/portrait.jpg" alt="Portrait de {AUTEUR}" width="96" height="96">'
+            f'<div><p class="kicker" id="t-aut">Qui écrit cette veille ?</p>'
+            f'<p><strong>{AUTEUR}</strong>, responsable communication et marketing B2B depuis seize ans. '
+            f'Je pose les fondations de marque avant de brancher les outils, et je cherche aujourd\'hui une équipe où les construire dans la durée.</p>'
+            f'<p><a href="{base}qui-suis-je.html">Mon parcours et mon CV</a> · <a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a></p></div></div></aside>')
+
+
+def page_qui():
+    cv = '<a class="btn" href="assets/cv/Benedicte-Lallement-CV.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-fr" data-goatcounter-title="Téléchargement du CV">Télécharger mon CV (PDF) <span aria-hidden="true">↗</span></a>'
+    cv_en = '<a class="btn btn-sec" href="assets/cv/Benedicte-Lallement-CV-EN.pdf" target="_blank" rel="noopener" lang="en" data-goatcounter-click="cv-en" data-goatcounter-title="CV in English">English CV <span aria-hidden="true">↗</span></a>'
+    blocs = [
+        ("Marque et positionnement", "Plateforme de marque, rebranding, identité : rendre une entreprise lisible, cohérente et reconnaissable.",
+         "Chez Etrali, deux rebrandings après deux rachats successifs, sur 12 filiales, avec une agence à Londres et l'équipe marketing de New York. Chez Jordenen, la refonte complète de la plateforme de marque et du site."),
+        ("Contenus et communication", "Ligne éditoriale multicanal, newsletters, marketing de l'offre, communication interne et marque employeur.",
+         "Chez Jordenen, une ligne éditoriale construite avec les commerciaux, de nouvelles offres B2B lancées avec le comité de direction, un site interne et un parcours d'accueil des collaborateurs."),
+        ("L'IA au service de la marque", "Intégrer l'IA dans les pratiques d'une équipe sans perdre la voix ni la maîtrise éditoriale.",
+         "Certification EDHEC « Stratégie & Innovation face à la révolution IA » (2026), un webinaire « L'IA au quotidien » devant 60 professionnels, et cette veille, préparée chaque semaine avec un agent IA, relue et signée par moi."),
+    ]
+    b = "".join(f'<article><h3>{e(t)}</h3><p>{e(d)}</p><p class="preuve"><strong>En pratique :</strong> {e(pr)}</p></article>' for t, d, pr in blocs)
+    parcours = [
+        ("Depuis 2025", "Consultante indépendante", "Communication et marque B2B pour des PME et des agences : unification de marque, calendrier éditorial, landing page événementielle."),
+        ("2019 – 2024", "Responsable Communication Marketing · Jordenen", "Agence de communication par l'objet, 18 M€ de CA. Marque, contenus, offres, communication interne ; équipe communication, budget de 100 k€, membre du leadership team."),
+        ("2018", "External Communication Manager · Sodexo BRS (devenu Pluxee)", "Programme de contenu externe, ligne éditoriale, blog, filiales internationales."),
+        ("2013 – 2017", "Communication Manager · IPC Systems / Etrali", "Solutions voix et data pour les marchés financiers. Deux rebrandings, 12 filiales, Londres et New York."),
+        ("2012", "Chef de projet · Agence Evolve", "Agence de communication à Montreuil. Rebranding print « Below the Line » d'Altergaz sous la marque eni ; animation et suivi de 9 séminaires de formation réunissant plus de 400 partenaires commerciaux."),
+        ("2007 – 2011", "Assistante Communication & Office Manager · CW Investors", "Fonds d'investissement immobilier, à Paris et à Londres. Séminaire annuel et événements clients, relations presse, communication interne, participation à la refonte du site internet."),
+        ("2001 – 2007", "Assistante projets et ressources humaines", "Diverses sociétés."),
+    ]
+    tl = "".join(f'<li><span class="quand">{e(q)}</span><div><h3>{e(t)}</h3><p>{e(d)}</p></div></li>' for q, t, d in parcours)
+    offres = [("Diagnostic 360°", "audit de la communication et plan d'action à 90 jours"),
+              ("Direction marketing externalisée", "pilotage mensuel de la stratégie et des contenus"),
+              ("Brand & Comm externalisée", "ligne éditoriale et contenus, chaque mois"),
+              ("Starter IA", "intégrer l'IA dans les pratiques de communication de l'équipe")]
+    of = "".join(f'<li><strong>{e(t)}</strong> : {e(d)}</li>' for t, d in offres)
+    corps = f'''<main class="qui">
+<section class="qui-hero wrap"><div class="max qui-grid"><div>
+<p class="kicker">Qui suis-je</p>
+<h1>Je rends lisible et désirable une entreprise dont le produit ne se raconte pas tout seul.</h1>
+<p class="lede">Je suis {AUTEUR}, responsable communication et marketing B2B depuis seize ans, dans des univers techniques et de niche : marchés financiers, industrie, communication par l'objet.</p>
+<div class="actions">{cv} {cv_en}</div></div>
+<figure class="portrait"><img src="assets/img/portrait.jpg" alt="Portrait de {AUTEUR}" width="600" height="600"></figure></div></section>
+<section class="chiffres wrap" aria-label="En quelques chiffres"><div class="max"><div class="kgrid">
+<div class="k"><strong>16 ans</strong><p>d'expérience en communication et marketing B2B</p></div>
+<div class="k"><strong>12 filiales</strong><p>et deux rebrandings menés après deux rachats successifs</p></div>
+<div class="k"><strong>3</strong><p>certifications IA obtenues en 2026 : EDHEC, Google, Duke University</p></div>
+<div class="k"><strong>60</strong><p>professionnels au webinaire « L'IA au quotidien », avril 2026</p></div>
+</div></div></section>
+<section class="section wrap" aria-labelledby="t-fais"><div class="max"><h2 id="t-fais">Ce que je fais</h2><p class="lede">La méthode avant l'outil : d'abord une marque claire, une ligne éditoriale tenue et des preuves, ensuite les outils pour accélérer.</p><div class="mgrid">{b}</div></div></section>
+<section class="section wrap" aria-labelledby="t-cherche"><div class="max cherche"><div>
+<p class="kicker">Ce que je cherche</p><h2 id="t-cherche">Une équipe et un projet à porter dans la durée</h2>
+<p>Je cherche un poste de <strong>responsable ou directrice marketing et communication B2B</strong>, en CDI, en Île-de-France : une entreprise dont la marque mérite d'être construite, une équipe à faire grandir, un comité de direction avec qui arbitrer.</p>
+<p>Anglais courant : un an aux États-Unis, un an à Londres, et l'anglais comme langue de travail sur la plupart de mes postes.</p>
+<div class="actions"><a class="btn" href="mailto:{MAIL}">Recruteurs, dirigeants : parlons-en</a> <a class="btn btn-sec" href="{LINKEDIN}" target="_blank" rel="noopener">Mon profil LinkedIn <span aria-hidden="true">↗</span></a></div></div>
+<div class="missions"><p class="kicker">Et en attendant</p><h3>J'accompagne aussi des entreprises en mission</h3><ul>{of}</ul>
+<p><a href="{CALENDLY}" target="_blank" rel="noopener">Prendre rendez-vous pour en parler <span aria-hidden="true">↗</span></a></p></div></div></section>
+<section class="section wrap" aria-labelledby="t-parc"><div class="max"><h2 id="t-parc">Mon parcours</h2><ol class="frise">{tl}</ol>
+<p class="formation"><strong>Formation :</strong> CELSA Paris-Sorbonne, Master 1 Communication (2012) · EDHEC, Stratégie & Innovation face à la révolution IA (2026) · Google, IA Prompting Essentials (2026) · Duke University / Coursera, AI for Productivity (2026).</p>
+<div class="actions">{cv} {cv_en}</div></div></section>
+<section class="tendance wrap"><div class="max"><p class="kicker">Pourquoi cette veille</p><p>Chaque lundi, je publie des faits datés, sourcés et vérifiés, et ce qu'ils changent pour une équipe marketing B2B. C'est ma façon de rester à jour, et la meilleure preuve de ma méthode : chercher, vérifier, trier, puis signer.</p></div></section>
+</main>'''
+    (RACINE / "qui-suis-je.html").write_text(tete(f"Qui suis-je · {AUTEUR}, marketing et communication B2B", f"{AUTEUR}, responsable communication et marketing B2B depuis seize ans : marque, contenus, communication interne et IA. CV en français et en anglais.", "qui-suis-je.html", "assets/img/portrait.jpg") + barre("", "qui") + corps + pied(""))
 
 
 def description(n):
@@ -215,6 +284,7 @@ document.querySelectorAll("#liste li").forEach(li=>{{li.hidden=!!b.dataset.t&&!l
 {bouton} {LIEN_INSCRIPTION("Recevoir la veille chaque lundi", "btn btn-sec")}</div>
 {couv}</div></main>'''
     (RACINE / "livre-blanc.html").write_text(tete(f"Le livre blanc · La veille de {AUTEUR}", "IA, marketing, communication, design : ce qui a changé de janvier à septembre 2026.", "livre-blanc.html") + barre("", "lb") + page_lb + pied(""))
+    page_qui()
     (RACINE / ".nojekyll").write_text("")
     if og:
         images_og(nums)

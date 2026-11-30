@@ -18,7 +18,7 @@
  "image": {
   "src": "assets/img/009-une.jpg",
   "alt": "Visuel : une grille de carrés gris identiques, et un seul carré rouge, penché, qui ressort",
-  "style": "collage"
+  "style": "photo"
  },
  "chiffres_cles": [
   {
@@ -60,7 +60,8 @@
    "image": {
     "src": "assets/img/009-clics.jpg",
     "alt": "Schéma : taux de clic des mots-clés français avec résumé IA de Google, juin et octobre 2026, −22,4 %",
-    "style": "collage"
+    "style": "photo",
+    "accent": "vert"
    },
    "encart": {
     "titre": "Comment faire",

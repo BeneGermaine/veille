@@ -1,0 +1,322 @@
+{
+ "numero": 10,
+ "slug": "010",
+ "lundi": "2026-12-07",
+ "label": "Lundi 7 décembre 2026",
+ "couleur_tendance": {
+  "nom": "Aqua Splash",
+  "hex": "#85CED1",
+  "doux": "#d3eef0"
+ },
+ "titre": "Quand l'IA produit tout, le design montre la main.",
+ "chapo": [
+  "Pantone choisit Aqua Splash, un bleu-vert, comme couleur de l'année 2027, et les rapports de tendances graphiques s'accordent sur le fait main, les textures, le collage et la mise en page éditoriale. Dans le même temps, une étude estime que plus de 4 posts LinkedIn sur 10 seraient écrits par l'IA.",
+  "Pour une marque B2B, l'enjeu n'est plus de produire davantage mais d'être reconnue : une charte capable d'accueillir une tendance sans se diluer, des contenus signés, et des preuves pour défendre ses budgets 2027. Dans ce numéro, Aqua Splash s'invite en accent dans notre propre charte, pour montrer comment jouer avec une couleur de l'année sans toucher aux fondations."
+ ],
+ "themes": [
+  "Design",
+  "Communication",
+  "Marketing",
+  "IA",
+  "Digital"
+ ],
+ "image": {
+  "src": "assets/img/010-une.jpg",
+  "alt": "Visuel : les quatre couleurs de la charte Béné Germaine, rouge, vert, noir et blanc, et un carré Aqua Splash penché qui vient s'y poser",
+  "style": "collage"
+ },
+ "chiffres_cles": [
+  {
+   "chiffre": "14-4812",
+   "texte": "la référence d'Aqua Splash, un bleu-vert entre turquoise et vert feuille, couleur de l'année 2027 de Pantone, dévoilée le 1er décembre",
+   "source": "Wallpaper, 1er déc.",
+   "url": "https://www.wallpaper.com/design-interiors/pantone-colour-of-the-year-2027"
+  },
+  {
+   "chiffre": "+108 %",
+   "texte": "de hausse de la part des utilisateurs de l'outil de design Kittl qui ont cherché « collage », de janvier à mi-novembre 2026 par rapport à la même période de 2025 (données de l'éditeur)",
+   "source": "Kittl, 22 nov.",
+   "url": "https://www.kittl.com/blogs/graphic-design-trends-2027/"
+  },
+  {
+   "chiffre": "41,6 %",
+   "texte": "des posts LinkedIn analysés entre juin et octobre 2026 seraient « écrits par l'IA » (plus 5,4 % « mixtes »), selon GPTZero, une entreprise qui vend un détecteur de textes générés par IA. À prendre avec des pincettes : le chiffre porte uniquement sur les posts lus par les utilisateurs de son extension, et aucun détecteur n'est fiable à 100 %",
+   "source": "GPTZero, 3 déc.",
+   "url": "https://gptzero.me/news/scrolling-through-ghosts"
+  },
+  {
+   "chiffre": "72 %",
+   "texte": "des grands annonceurs interrogés dans le monde s'attendent à devoir davantage prouver l'efficacité de leurs dépenses pour obtenir leur budget 2027 : montrer quel canal a vraiment amené les clients, mesurer l'évolution de leur notoriété, comparer une campagne à un groupe témoin. En France, 44 % le pensent et aucun n'attend l'inverse",
+   "source": "WFA, 3 déc.",
+   "url": "https://wfanet.org/knowledge/item/2026/12/03/signs-of-slowing-investment-in-media-for-2027"
+  }
+ ],
+ "regard": {
+  "texte": "Cette semaine, les rapports de tendances disent la même chose que les moteurs de recherche : ce qui se remarque, c'est ce qui porte une trace humaine. Un trait de crayon, une photo de l'équipe, un point de vue signé pèsent plus qu'un visuel parfait produit en série. Une couleur de l'année ne remplace pas une charte : elle se teste en accent, comme dans ce numéro, sans toucher aux fondations. C'est tout l'intérêt d'une plateforme de marque bien tenue : savoir ce qui nous appartient, ce qu'on peut emprunter à l'air du temps, et ce qu'on refuse. Pour 2027, je miserais moins sur la tendance que sur la signature.",
+  "statut": "valide"
+ },
+ "etapes": [
+  {
+   "id": "couleur",
+   "titre": "Une couleur pour 2027",
+   "faits": [
+    "aqua-splash"
+   ],
+   "image": {
+    "src": "assets/img/010-couleur.jpg",
+    "alt": "Formes abstraites ondulées en relief, au grain fin, dans des tons turquoise, bleu-vert, bleu et orangé",
+    "style": "collage"
+   },
+   "encart": {
+    "titre": "Comment jouer avec sa charte",
+    "texte": "1. Garder sa charte : une couleur de tendance reste un accent, jamais une couleur principale. 2. Lui choisir une place : un filet, un surlignage, un encadré, le fond d'un visuel ponctuel, comme dans ce numéro. 3. Vérifier l'accord : posez-la à côté de votre palette ; si elle jure, renoncez-y. 4. Vérifier la lisibilité : couleur claire, elle ne convient pas pour du texte sur fond blanc ; un texte noir sur fond Aqua Splash, en revanche, se lit bien. 5. La limiter dans le temps : une campagne, une saison, un salon. Valeur écran indicative : #85CED1 (les valeurs officielles sont sur le site de Pantone)."
+   }
+  },
+  {
+   "id": "main",
+   "titre": "Le retour de la main",
+   "faits": [
+    "tendances-2027"
+   ],
+   "image": {
+    "src": "assets/img/010-main.jpg",
+    "alt": "Schéma : les six tendances graphiques 2027, traits faits main, textures, collage, mise en page éditoriale, couleurs terre, un seul objet au centre",
+    "style": "collage"
+   },
+   "encart": {
+    "titre": "Comment faire, sans changer de charte",
+    "texte": "1. Une photo réelle plutôt qu'une image générée : l'équipe, l'atelier, un croquis de travail. 2. Une texture discrète (grain de papier) sur vos visuels LinkedIn ou la couverture d'un livre blanc. 3. Un seul objet ou un seul chiffre au centre d'un visuel, entouré de blanc. 4. Une mise en page éditoriale pour vos documents longs : titres forts, grille visible, citations mises en avant. 5. Garder ses couleurs : couleurs terre ou Aqua Splash en accent seulement."
+   }
+  },
+  {
+   "id": "textes",
+   "titre": "Des textes produits à la chaîne",
+   "faits": [
+    "gptzero"
+   ],
+   "image": {
+    "src": "assets/img/010-textes.jpg",
+    "alt": "Gros plan sur une main qui tape sur un clavier rétroéclairé, lumières rouges et bleues floues",
+    "style": "photo"
+   },
+   "encart": {
+    "titre": "Comment vérifier un texte",
+    "texte": "Comment ça marche : un détecteur mesure à quel point un texte est prévisible pour un modèle d'IA (mots attendus, phrases de longueur très régulière) ; il donne une probabilité, pas une preuve. Gratuit : GPTZero propose une formule gratuite sur gptzero.me, jusqu'à 10 000 mots par mois ; on colle le texte et on obtient un score global. Payant : de 12,99 à 24,99 dollars par mois en facturation annuelle (23,99 à 45,99 dollars au mois), pour davantage de volume et d'analyses détaillées (prix relevés par PCWorld, à vérifier sur la page tarifs de GPTZero). Bon usage : vérifier ses propres textes avant publication ; ne jamais juger un collègue, un candidat ou un prestataire sur ce seul score."
+   }
+  },
+  {
+   "id": "preuves",
+   "titre": "Des preuves pour décider",
+   "faits": [
+    "budgets-2027",
+    "search-console"
+   ],
+   "image": {
+    "src": "assets/img/010-preuves.jpg",
+    "alt": "Schéma : budgets médias 2027, 37 % des grands annonceurs prévoient une hausse, 22 % une baisse, 72 % attendent que les preuves d'efficacité pèsent davantage",
+    "style": "collage"
+   },
+   "encart": {
+    "titre": "Comment lire vos clics venus de l'IA",
+    "texte": "Qui : toute personne ayant accès à la propriété Search Console du site (vous, votre agence web ou votre webmaster). Où : Search Console > Performances > Fonctionnalités d'IA générative ; colonnes total des clics, total des impressions, CTR moyen. À regarder : les pages citées dans les réponses IA et leur taux de clic, comparées à vos pages d'offre. À faire dès maintenant : exporter ces données chaque mois, car on ne sait pas encore si l'historique antérieur au 1er décembre sera disponible (conseil d'Abondance)."
+   }
+  }
+ ],
+ "faits": {
+  "aqua-splash": {
+   "id": "aqua-splash",
+   "themes": [
+    "Design"
+   ],
+   "titre": "Pantone choisit Aqua Splash, un bleu-vert, comme couleur de l'année 2027",
+   "mot": "Couleur de l'année",
+   "resume": "Pantone a dévoilé le 1er décembre sa couleur de l'année 2027 : Aqua Splash (PANTONE 14-4812), un bleu-vert entre turquoise et vert feuille, décrit comme une teinte inspirée de l'eau « qui redonne vie et rajeunit ». Elle succède à Cloud Dancer, le blanc cassé choisi pour 2026. Pour Leatrice Eiseman, directrice du Pantone Color Institute, elle « signale la confiance » et c'est « un pas de côté par rapport à la foule ». Pantone propose six palettes d'accords pour l'utiliser. La couleur était déjà présente dans les collections de mode printemps-été 2027, la décoration et les cosmétiques. Elle divise : certains la comparent au bleu d'une marque de joaillerie connue ou à un dentifrice. Ce n'est pas la seule couleur de l'année 2027 : WGSN, cabinet de prévision des tendances, et Coloro avaient désigné dès avril 2025 un autre bleu, Luminous Blue (code Coloro 125-28-38), « à la fois mystérieux et excentrique ». Bémol : les pages officielles de Pantone n'ont pas pu être consultées ; informations recoupées par Wallpaper et Paris Match Belgique. La valeur écran #85CED1, utilisée dans ce numéro, est indicative.",
+   "impact": "Pas question de changer de charte pour une tendance : Aqua Splash peut servir d'accent ponctuel (visuels de fin d'année, salon, campagne courte) si elle s'accorde avec vos couleurs. C'est aussi un bon prétexte à un contenu de marque : montrer comment votre charte dialogue, ou non, avec la couleur de l'année.",
+   "sources": [
+    [
+     "Wallpaper",
+     "1er déc.",
+     "https://www.wallpaper.com/design-interiors/pantone-colour-of-the-year-2027"
+    ],
+    [
+     "Paris Match Belgique",
+     "2 déc.",
+     "https://www.parismatch.be/lifestyle/mode-mode/2026/12/02/une-teinte-inspiree-de-leau-qui-redonne-vie-et-rajeunit-pantone-a-devoile-la-couleur-de-lannee-2027-et-elle-donne-bien-des-idees-aux-internautes-DRMAFFQFONDW3GE34GD56VBKFY/"
+    ],
+    [
+     "FashionUnited (Luminous Blue)",
+     "29 avril 2025",
+     "https://fashionunited.fr/actualite/mode/wgsn-et-coloro-nomment-luminous-blue-couleur-de-lannee-2027/2025042937949"
+    ]
+   ],
+   "chiffre": [
+    "14-4812",
+    "PANTONE Aqua Splash"
+   ]
+  },
+  "tendances-2027": {
+   "id": "tendances-2027",
+   "themes": [
+    "Design",
+    "Communication"
+   ],
+   "titre": "Design 2027 : imparfait, fait main, et assumé",
+   "mot": "Tendances graphiques",
+   "resume": "Deux rapports de tendances graphiques 2027, publiés en novembre, vont dans le même sens. Envato, plateforme de ressources pour créatifs, s'appuie sur les recherches, téléchargements et demandes à l'IA de ses utilisateurs (4 novembre). Il retient huit tendances, dont la « fracture visible » (traits de crayon, papier déchiré, scans laissés apparents), les textures mates (grain de papier, lin), les couleurs terre (terracotta, sauge, vieux rose, bleu poudré, olive profond), le néo-brutalisme (typographies lourdes, aplats, grilles visibles) et le « hero object », un seul objet au centre entouré de blanc. Selon Envato, les recherches d'éléments dessinés à la main progressent de 25 % sur sa plateforme, et celles de textures papier de 16 % fin 2026. Kittl, outil de design en ligne, résume la tendance d'une formule : « le parfait est dépassé, la personnalité arrive » (22 novembre). La part de ses utilisateurs qui cherchent « collage » a progressé de 108 % de janvier à mi-novembre 2026 par rapport à 2025, celle des créateurs qui utilisent des modèles faits main a presque doublé en un an, et les recherches de mise en page éditoriale ont presque doublé. Bémol : deux éditeurs d'outils de design, qui mesurent ce que cherchent leurs propres utilisateurs ; des signaux, pas une étude de marché, et des tendances surtout repérées dans le grand public, à adapter au B2B.",
+   "impact": "En B2B, inutile de suivre chaque tendance : la plus utile est la plus simple, montrer la main humaine (croquis, coulisses, photos réelles de l'équipe) plutôt que des visuels parfaits produits en série. La mise en page éditoriale et le « hero object » s'adaptent bien aux présentations, aux livres blancs et aux posts : un seul message, beaucoup de blanc.",
+   "sources": [
+    [
+     "Envato",
+     "4 nov.",
+     "https://elements.envato.com/learn/graphic-design-trends"
+    ],
+    [
+     "Kittl",
+     "22 nov.",
+     "https://www.kittl.com/blogs/graphic-design-trends-2027/"
+    ]
+   ],
+   "chiffre": [
+    "+108 %",
+    "de recherches « collage » chez les utilisateurs de Kittl"
+   ]
+  },
+  "gptzero": {
+   "id": "gptzero",
+   "themes": [
+    "IA",
+    "Communication"
+   ],
+   "titre": "Selon une étude, plus de 4 posts LinkedIn sur 10 seraient écrits par l'IA",
+   "mot": "Textes générés",
+   "resume": "Chiffre à prendre avec des pincettes. Il vient de GPTZero, une entreprise qui vend un détecteur de textes générés par IA, et il porte uniquement sur les posts lus par les utilisateurs de son extension de navigateur, entre le 23 février et le 31 octobre 2026 (43 millions de posts sur LinkedIn, Facebook, X, YouTube, Reddit et d'autres plateformes). Selon cette analyse, 41,6 % des posts LinkedIn analysés de juin à octobre (5,5 millions) seraient « écrits par l'IA » et 5,4 % « mixtes », contre 31,1 % en février ; ce serait le taux le plus élevé des plateformes étudiées (Facebook 25 %, X 13 %). Les posts longs seraient les plus concernés : 37,5 % des textes de 1 000 à 2 000 caractères, toutes plateformes confondues, contre 5,1 % des posts de moins de 300 caractères. Interrogé par Bloomberg, LinkedIn affirme avoir réduit de 40 % les vues des contenus « AI slop » (contenus générés de faible qualité) depuis avril. Bémol : l'éditeur de l'étude a intérêt à montrer un chiffre élevé ; l'échantillon dépend de ce que voient ses propres utilisateurs ; aucun détecteur n'est fiable à 100 % (un texte écrit par une personne peut être classé « IA », et inversement) ; les posts trop courts ne sont pas analysés. Le chiffre de LinkedIn n'est pas vérifiable de l'extérieur. Une tendance, pas une mesure exacte.",
+   "impact": "Sur LinkedIn, un texte générique se noie dans la masse : ce qui se remarque, c'est un point de vue signé, un exemple vécu, un chiffre de l'entreprise. Utiliser l'IA pour préparer un post n'est pas le problème ; publier un texte que personne n'a vraiment relu ni enrichi, si.",
+   "sources": [
+    [
+     "GPTZero",
+     "3 déc.",
+     "https://gptzero.me/news/scrolling-through-ghosts"
+    ],
+    [
+     "Unite.AI (en français)",
+     "3 déc.",
+     "https://www.unite.ai/fr/gptzero-flags-41-6-of-linkedin-posts-scanned-as-ai-written/"
+    ],
+    [
+     "Let's Data Science, d'après Bloomberg",
+     "3 déc.",
+     "https://letsdatascience.com/news/gptzero-finds-about-40-of-linkedin-posts-are-ai-generated-ef177b36"
+    ],
+    [
+     "PCWorld (tarifs GPTZero)",
+     "16 nov.",
+     "https://www.pcworld.com/article/3278225/gptzero-review.html"
+    ]
+   ],
+   "chiffre": [
+    "41,6 %",
+    "des posts LinkedIn analysés, selon un vendeur de détecteurs"
+   ]
+  },
+  "budgets-2027": {
+   "id": "budgets-2027",
+   "themes": [
+    "Marketing",
+    "Communication"
+   ],
+   "titre": "Budgets médias 2027 : moins d'optimisme, plus d'exigence de preuves",
+   "mot": "Budgets 2027",
+   "resume": "L'étude annuelle de la Fédération mondiale des annonceurs (WFA), menée avec Ebiquity et, en France, l'Union des marques, a été publiée le 3 décembre pour le monde (739 réponses, avec 18 associations d'annonceurs partenaires, du 9 septembre au 16 octobre). 37 % des grands annonceurs mondiaux prévoient d'augmenter leurs budgets médias en 2027, contre 46 % pour 2026 et 49 % pour 2025 ; 22 % prévoient une baisse. 72 % s'attendent à ce que les preuves d'efficacité pèsent davantage dans leurs décisions. Côté canaux, 88 % veulent investir plus dans les créateurs de contenu et les influenceurs, quand 73 % prévoient de réduire la télévision classique et 61 % la presse imprimée. En France, d'après les résultats présentés le 25 novembre, 44 % des marketeurs s'attendent à ce que les preuves d'efficacité pèsent plus, aucun n'attend l'inverse, 38 % veulent lier davantage la rémunération des agences à l'efficacité des campagnes, et près de 90 % voient déjà l'IA dans leurs processus de communication. Bémol : étude centrée sur les grands annonceurs, sans distinction B2B ; résultats français connus par CB News et Comarketing-News.",
+   "impact": "Pour défendre un budget 2027, préparez des preuves concrètes : noter dans le CRM d'où vient chaque demande de devis (salon, webinaire, post LinkedIn), refaire chaque année la même petite enquête de notoriété auprès des clients et prospects, comparer deux versions d'une action (deux objets d'e-mail, une région avec campagne et une sans). La montée des créateurs de contenu touche aussi le B2B : experts, clients et collaborateurs qui prennent la parole sont des relais à structurer.",
+   "sources": [
+    [
+     "WFA",
+     "3 déc.",
+     "https://wfanet.org/knowledge/item/2026/12/03/signs-of-slowing-investment-in-media-for-2027"
+    ],
+    [
+     "CB News",
+     "25 nov.",
+     "https://www.cbnews.fr/etudes/budgets-medias-2027-les-6-priorites-annonceurs-francais"
+    ],
+    [
+     "Comarketing-News",
+     "2 déc.",
+     "https://comarketing-news.fr/budgets-2027-les-marques-naviguent-a-vue/"
+    ]
+   ],
+   "chiffre": [
+    "72 %",
+    "attendent plus de poids des preuves d'efficacité"
+   ]
+  },
+  "search-console": {
+   "id": "search-console",
+   "themes": [
+    "Digital",
+    "IA"
+   ],
+   "titre": "Search Console affiche enfin les clics venus des réponses IA de Google",
+   "mot": "Mesure",
+   "resume": "Depuis le 1er décembre, le rapport « Fonctionnalités d'IA générative » de Google Search Console montre, pour chaque site, les clics et le taux de clic venus des résumés IA (AI Overviews) et du mode IA, en plus des impressions déjà visibles depuis septembre. Les chiffres se lisent par page, pays, appareil et jour. Dans les prochaines semaines, Google ajoute des « groupes de requêtes » qui regroupent les recherches proches par thème, avec une « part d'impressions » : la part des réponses IA de ce thème qui affichent un lien vers votre site. Selon Google, près d'un tiers des clics venus de ses réponses IA mènent vers un site que l'internaute n'avait pas visité depuis Google au cours des douze derniers mois. SEO ou GEO ? C'est du GEO : on mesure la visibilité dans les réponses des IA de Google, pas le classement dans les liens classiques. Bémol : rapport encore en bêta ; les requêtes individuelles restent masquées ; les chiffres globaux sont ceux de Google.",
+   "impact": "Pour la première fois, on peut chiffrer ce que les réponses IA de Google apportent au site : un indicateur à ajouter au tableau de bord mensuel, et une preuve de plus pour défendre ses contenus. Les thèmes où vous êtes absents des réponses IA deviennent une liste de contenus à écrire ou à renforcer.",
+   "sources": [
+    [
+     "Google",
+     "1er déc.",
+     "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+    ],
+    [
+     "Abondance",
+     "1er déc.",
+     "https://www.abondance.com/20261201-3125053-annonce-clics-ctr-ai-discover-search-console.html"
+    ],
+    [
+     "Blog du Modérateur",
+     "1er déc.",
+     "https://www.blogdumoderateur.com/search-console-google-affiche-clics-ai-overviews-mode-ia/"
+    ]
+   ],
+   "chiffre": [
+    "1er déc.",
+    "clics IA visibles dans Search Console"
+   ]
+  }
+ },
+ "metier": [
+  {
+   "theme": "Communication",
+   "chiffre": "20 déc.",
+   "titre": "LinkedIn retire e-mails, entreprises et postes de l'export des relations",
+   "image": {
+    "src": "assets/img/010-linkedin.jpg",
+    "alt": "Schéma : sauvegarder ses relations LinkedIn avant le 20 décembre, en quatre étapes",
+    "style": "collage"
+   },
+   "texte": "À partir du 20 décembre, le fichier d'export des relations LinkedIn ne contiendra plus l'adresse e-mail, l'entreprise actuelle ni le poste des contacts : il gardera seulement les prénoms et noms, les liens vers les profils et les dates de mise en relation. D'ici là, l'export complet reste possible ; les e-mails n'y figurent que pour les contacts qui ont autorisé ce partage. LinkedIn explique vouloir « garantir que vous gardiez l'accès à vos propres données tout en améliorant la protection de la vie privée de vos relations ». Les profils et les relations restent visibles sur LinkedIn, et vos statistiques ne changent pas : seul ce qu'on peut exporter change. Pour sauvegarder : sur ordinateur, icône « Vous » > Préférences et confidentialité > Confidentialité des données > Télécharger vos données, puis archive complète ; réponse en 24 à 48 heures, lien valable 72 heures : faites la demande vers le 15 décembre au plus tard. Bémol : la page d'aide de LinkedIn n'a pas pu être consultée directement ; informations recoupées par plusieurs médias spécialisés.",
+   "impact": "Prospection : sans entreprise ni poste, l'export ne permet plus de trier vos relations par société ou par fonction ; il faudra passer par Sales Navigator (payant) ou d'autres outils. À la prochaine importation dans le CRM, rapprochez les contacts par le lien de leur profil plutôt que par leur nom. Et ne réutilisez les e-mails qu'en respectant le RGPD (base légale, information, désinscription).",
+   "sources": [
+    [
+     "Social Media Today",
+     "30 nov.",
+     "https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/"
+    ],
+    [
+     "Windows Central",
+     "3 déc.",
+     "https://www.windowscentral.com/microsoft/linkedin-is-stripping-emails-companies-and-job-titles-from-connection-exports-on-december-20-here-is-how-to-back-up-your-network-now"
+    ],
+    [
+     "Salesdorado",
+     "1er déc.",
+     "https://salesdorado.com/en/news/linkedin-connections-export-december-20/"
+    ]
+   ]
+  }
+ ],
+ "tendance": "Le design repasse devant la production. Quand les outils fabriquent du texte et de l'image en continu, la différence se voit dans ce qu'ils ne font pas seuls : un trait imparfait, une matière, un choix éditorial assumé. Les couleurs de l'année 2027, un bleu-vert chez Pantone, un bleu chez WGSN, invitent à la nuance plutôt qu'au spectaculaire. Pour une marque B2B, l'enjeu est double : garder une charte stable, capable d'accueillir une tendance en accent sans se diluer, et prouver ce qu'elle avance, auprès de ses clients comme de sa direction, qui réclame des preuves d'efficacité pour les budgets 2027.",
+ "email": {
+  "preheader": "Aqua Splash, fait main, collage : ce que le design 2027 change pour votre marque.",
+  "question": "Quelle tendance 2027 pourriez-vous tester sans toucher à votre charte ?"
+ }
+}

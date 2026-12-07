@@ -118,7 +118,7 @@ def page_numero(n, prec, suiv, base):
         enc = ""
         if x.get("encart"):
             enc = f'<aside class="encart"><h4>{e(x["encart"]["titre"])}</h4><p>{e(x["encart"]["texte"])}</p></aside>'
-        et.append(f'''<section class="etape wrap {("ton-rouge", "ton-vert")[i % 2]}" id="{x["id"]}" aria-labelledby="h-{x["id"]}"><div class="max">
+        et.append(f'''<section class="etape wrap {(("ton-aqua", "ton-rouge", "ton-aqua", "ton-vert") if n.get("couleur_tendance") else ("ton-rouge", "ton-vert", "ton-rouge", "ton-vert"))[i % 4]}" id="{x["id"]}" aria-labelledby="h-{x["id"]}"><div class="max">
   <div class="etape-tete"><span class="rang gsq" aria-hidden="true">{i + 1:02d}</span><div><p class="kicker">Le fil de la semaine</p><h2 id="h-{x["id"]}">{e(x["titre"])}</h2></div></div>
   {photo(base, x.get("image"))}{faits}{enc}</div>
 </section>''')
@@ -157,7 +157,11 @@ def page_numero(n, prec, suiv, base):
             f'<li>{e(a["texte"])} <a href="{e(a["url"])}" target="_blank" rel="noopener">Lire sur {e(a["source"])} ↗</a></li>' for a in n["aussi"]) + "</ul></div></section>"
     p = f'<a href="{base}numeros/{prec["slug"]}.html">← N° {prec["numero"]} · {e(prec["label"])}</a>' if prec else '<span class="vide">Premier numéro</span>'
     s = f'<a href="{base}numeros/{suiv["slug"]}.html">N° {suiv["numero"]} · {e(suiv["label"])} →</a>' if suiv else f'<a href="{base}archives.html">Tous les numéros →</a>'
-    return f'''<div class="bienvenue wrap"><div class="max"><p><strong>Bienvenue dans la veille de {AUTEUR}.</strong> Chaque lundi, ce qui a bougé dans l'IA, le marketing, la communication et le design B2B : quelques faits datés et sourcés, et ce qu'ils changent concrètement pour une équipe marketing. <a href="{base}archives.html">Voir tous les numéros</a> · {LIEN_INSCRIPTION("Recevoir la veille par e-mail")}</p></div></div>
+    ct = n.get("couleur_tendance")
+    style_ct = (f'<style>.ton-aqua{{--acc:{ct["hex"]};--acc-doux:{ct["doux"]}}}.kgrid .k:nth-child(odd) strong::after{{background:{ct["hex"]}}}'
+                f'.regard blockquote{{border-left-color:{ct["hex"]};border-left-width:6px}}.tendance .kicker{{color:{ct["hex"]}}}'
+                f'.une .meta .num{{background:{ct["hex"]};color:#111;padding:2px 8px;border-radius:4px}}</style>') if ct else ""
+    return style_ct + f'''<div class="bienvenue wrap"><div class="max"><p><strong>Bienvenue dans la veille de {AUTEUR}.</strong> Chaque lundi, ce qui a bougé dans l'IA, le marketing, la communication et le design B2B : quelques faits datés et sourcés, et ce qu'ils changent concrètement pour une équipe marketing. <a href="{base}archives.html">Voir tous les numéros</a> · {LIEN_INSCRIPTION("Recevoir la veille par e-mail")}</p></div></div>
 <nav class="collant" aria-label="Parties de ce numéro" hidden><div class="max">{collant}</div></nav>
 <div class="une wrap"><div class="max">
   <div class="meta"><span class="num">N° {n["numero"]}</span><span>{e(n["label"])}</span></div>

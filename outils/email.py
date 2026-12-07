@@ -57,7 +57,7 @@ body{{width:1200px;height:640px;background:#fff;font-family:Arimo,"Liberation Sa
 .pt{{color:{ROUGE}}}
 .date{{position:absolute;right:64px;top:58px;font-size:30px;font-weight:700;text-align:right;line-height:1.35}}
 .date span{{display:block;font-weight:400;color:{GRIS}}}
-.aplat{{position:absolute;left:40px;top:180px;width:1096px;height:434px;background:{VERT};border-radius:10px}}
+.aplat{{position:absolute;left:40px;top:180px;width:1096px;height:434px;background:{(n.get("couleur_tendance") or {}).get("hex", VERT)};border-radius:10px}}
 .aplat.plein{{background:{NOIR}}}
 .ph{{position:absolute;left:64px;top:156px;width:1096px;height:434px;object-fit:cover;border-radius:10px;filter:{filtre}}}
 .num{{position:absolute;left:96px;top:470px;width:150px;height:150px;background:{ROUGE};color:#fff;transform:rotate(-6deg);border-radius:6px;
@@ -92,17 +92,18 @@ def surtitre(t, couleur=ROUGE):
             f'letter-spacing:0.14em;text-transform:uppercase;color:{couleur};">{e(t)}</p>')
 
 
-def filet():
+def filet(acc=VERT):
     return (f'<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>'
-            f'<td style="width:48px;height:4px;background-color:{VERT};font-size:0;line-height:0;border-radius:2px;">&nbsp;</td></tr></table>')
+            f'<td style="width:48px;height:4px;background-color:{acc};font-size:0;line-height:0;border-radius:2px;">&nbsp;</td></tr></table>')
 
 
 def chiffres(n):
     ks = n["chiffres_cles"][:4]
+    acc = (n.get("couleur_tendance") or {}).get("hex", VERT)
     cell = lambda k, i: (
         f'<td class="col" width="50%" valign="top" style="width:50%;padding:0 {12 if i % 2 == 0 else 0}px 22px {0 if i % 2 == 0 else 12}px;">'
         f'<p style="margin:0;font-family:{POLICE};font-size:34px;line-height:38px;font-weight:bold;letter-spacing:-0.03em;color:{ROUGE if i in (0, 3) else NOIR};">{e(k["chiffre"])}</p>'
-        f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 10px 0;"><tr><td style="width:32px;height:3px;background-color:{VERT};font-size:0;line-height:0;">&nbsp;</td></tr></table>'
+        f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 10px 0;"><tr><td style="width:32px;height:3px;background-color:{acc if i % 2 else VERT};font-size:0;line-height:0;">&nbsp;</td></tr></table>'
         f'<p style="margin:0;font-family:{POLICE};font-size:14px;line-height:21px;color:{NOIR};">{e(k["texte"])}</p>'
         f'<p style="margin:6px 0 0 0;font-family:{POLICE};font-size:12px;line-height:17px;"><a href="{e(k["url"])}" style="color:{GRIS};text-decoration:underline;">{e(k["source"])}</a></p></td>')
     rangs = ""
@@ -147,7 +148,7 @@ def regard(n):
     if r.get("statut") != "valide":
         return ""   # « Mon regard » n'apparaît que validé par Béné
     return (f'<tr><td class="px" style="padding:12px 40px 8px 40px;">'
-            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:{VERT};border-radius:10px;"><tr>'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:{(n.get("couleur_tendance") or {}).get("hex", VERT)};border-radius:10px;"><tr>'
             f'<td class="rg" style="padding:30px 32px 30px 32px;">'
             f'<p style="margin:0 0 4px 0;font-family:Georgia,serif;font-size:56px;line-height:40px;font-weight:bold;color:{NOIR};">“</p>'
             f'<p class="lbl" style="margin:0 0 12px 0;font-family:{POLICE};font-size:12px;line-height:16px;font-weight:bold;letter-spacing:0.14em;text-transform:uppercase;color:{NOIR};">Mon regard</p>'
@@ -179,7 +180,7 @@ def email(n):
     corps += ligne(surtitre(f'N° {n["numero"]} · {n["label"]}') +
                    f'<h1 class="h1" style="margin:0 0 18px 0;font-family:{POLICE};font-size:32px;line-height:38px;font-weight:bold;letter-spacing:-0.025em;color:{NOIR};">{e(n["titre"])}</h1>' +
                    "".join(f'<p style="margin:0 0 14px 0;font-family:{POLICE};font-size:16px;line-height:25px;color:{NOIR};">{e(p)}</p>' for p in intro) +
-                   filet(), 34, 8)
+                   filet((n.get("couleur_tendance") or {}).get("hex", VERT)), 34, 8)
     corps += ligne(surtitre("Les chiffres à retenir") + chiffres(n), 30, 4)
     corps += ligne(surtitre(f"Les faits de la semaine · {nb_faits}") + etapes(n, lien), 18, 0)
     if n.get("metier"):

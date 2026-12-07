@@ -43,7 +43,11 @@ function maj(){var y=window.scrollY;
  marquer(actif);}
 liens.forEach(function(a,k){a.addEventListener("click",function(){marquer(k);verrou=Date.now()+900;});});
 var t=0;window.addEventListener("scroll",function(){if(!t){t=requestAnimationFrame(function(){t=0;maj();});}},{passive:true});maj();
-if(haut)haut.addEventListener("click",function(ev){ev.preventDefault();window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});});})();</script>"""
+if(haut)haut.addEventListener("click",function(ev){ev.preventDefault();window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});});})();
+(function(){document.querySelectorAll(".replie").forEach(function(r){var p=r.querySelector("p");if(!p)return;r.classList.add("ferme");
+ if(p.scrollHeight<=p.clientHeight+4){r.classList.remove("ferme");return;}
+ var b=document.createElement("button");b.type="button";b.className="suite";b.textContent="Lire la suite";b.setAttribute("aria-expanded","false");
+ b.addEventListener("click",function(){var f=r.classList.toggle("ferme");b.textContent=f?"Lire la suite":"Réduire";b.setAttribute("aria-expanded",f?"false":"true");});r.appendChild(b);});})();</script>"""
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 
 e = lambda s: html.escape(str(s), quote=True)
@@ -85,6 +89,8 @@ def photo(base, img, cls="photo"):
         return ""
     cap = f'<figcaption>{e(img["legende"])}</figcaption>' if img.get("legende") else ""
     style = "nb" if img.get("style", "photo") == "photo" else "collage"
+    if img.get("format") == "schema":
+        style += " schema"
     acc = " acc-vert" if img.get("accent") == "vert" else ""
     return f'<figure class="{cls} {style}{acc} reveal"><img src="{base}{e(img["src"])}" alt="{e(img.get("alt", ""))}" loading="lazy">{cap}</figure>'
 
@@ -100,7 +106,7 @@ def bloc_fait(f):
     sources = "".join(lien_out(s[2], "Lire l'article complet", s[0] + (", " + s[1] if s[1] else "")) for s in f["sources"])
     return f'''<article class="fait">
   <div><div class="tags">{"".join(f'<span class="tag t-{cle_theme(t)}">{e(t)}</span>' for t in f["themes"])}{note}</div>
-    <h3>{e(f["titre"])}</h3><p>{e(f["resume"])}</p><div class="out">{sources}</div></div>
+    <h3>{e(f["titre"])}</h3><div class="replie"><p>{e(f["resume"])}</p></div><div class="out">{sources}</div></div>
   <div><div class="fig"><small>Le chiffre</small><strong>{e(c[0])}</strong><span>{e(c[1])}</span></div>
   <div class="chg"><h4>Ce que ça change pour une équipe marketing B2B</h4><p>{e(f["impact"])}</p></div></div>
 </article>'''
@@ -117,7 +123,7 @@ def page_numero(n, prec, suiv, base):
         faits = "".join(bloc_fait(n["faits"][fid]) for fid in x["faits"])
         enc = ""
         if x.get("encart"):
-            enc = f'<aside class="encart"><h4>{e(x["encart"]["titre"])}</h4><p>{e(x["encart"]["texte"])}</p></aside>'
+            enc = f'<details class="encart"><summary>{e(x["encart"]["titre"])}</summary><p>{e(x["encart"]["texte"])}</p></details>'
         et.append(f'''<section class="etape wrap {(("ton-aqua", "ton-rouge", "ton-aqua", "ton-vert") if n.get("couleur_tendance") else ("ton-rouge", "ton-vert", "ton-rouge", "ton-vert"))[i % 4]}" id="{x["id"]}" aria-labelledby="h-{x["id"]}"><div class="max">
   <div class="etape-tete"><span class="rang gsq" aria-hidden="true">{i + 1:02d}</span><div><p class="kicker">Le fil de la semaine</p><h2 id="h-{x["id"]}">{e(x["titre"])}</h2></div></div>
   {photo(base, x.get("image"))}{faits}{enc}</div>
@@ -127,7 +133,7 @@ def page_numero(n, prec, suiv, base):
     if n.get("metier"): entrees.append(("metier", "+", "Le métier, au-delà de l'IA"))
     if n.get("contexte"): entrees.append(("contexte", "+", "Le contexte"))
     if (n.get("regard") or {}).get("texte"): entrees.append(("regard", "+", "Mon regard"))
-    sommaire = "".join(f'<li><a href="#{a}"><b>{b}</b><span>{e(c)}</span><i aria-hidden="true">↓</i></a></li>' for a, b, c in entrees)
+    sommaire = "".join(f'<li><a href="#{a}"><b>{b}</b><span>{e(c)}</span></a></li>' for a, b, c in entrees)
     collant = "".join(f'<a href="#{a}" data-cible="{a}">{b if b != "+" else e(c.split(",")[0])}</a>' for a, b, c in entrees)
     cles = "".join(f'<div class="k"><strong>{e(k["chiffre"])}</strong><p>{e(k["texte"])}</p><a href="{e(k["url"])}" target="_blank" rel="noopener">{e(k["source"])} ↗</a></div>' for k in n["chiffres_cles"])
     reg = n.get("regard") or {}
@@ -138,7 +144,7 @@ def page_numero(n, prec, suiv, base):
     metier = ""
     if n.get("metier"):
         cartes = "".join(f'''<article>{photo(base, m.get("image"), "photo carte")}<div class="tags"><span class="tag t-{cle_theme(m["theme"])}">{e(m["theme"])}</span></div><strong class="n">{e(m["chiffre"])}</strong>
-<h3>{e(m["titre"])}</h3><p>{e(m["texte"])}</p><div class="chg"><h4>Ce que ça change</h4><p>{e(m["impact"])}</p></div>
+<h3>{e(m["titre"])}</h3><div class="replie"><p>{e(m["texte"])}</p></div><div class="chg"><h4>Ce que ça change</h4><p>{e(m["impact"])}</p></div>
 <div class="out">{"".join(lien_out(s[2], "Lire l'article complet", s[0] + (", " + s[1] if s[1] else "")) for s in m["sources"])}</div></article>''' for m in n["metier"])
         metier = f'<section class="section wrap" id="metier" aria-labelledby="t-met"><div class="max"><p class="kicker">Au-delà de l\'IA</p><h2 id="t-met">Le métier</h2><p class="lede">Marketing, communication, design : ce qui bouge dans nos métiers, IA ou pas.</p><div class="mgrid">{cartes}</div></div></section>'
     # boîte à outils : nouveautés d'outils faciles à adopter (clé optionnelle "outils" : nom, quoi, texte, source, url)

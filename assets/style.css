@@ -261,3 +261,66 @@ img{max-width:100%;display:block}
 .auteur-in img{flex:none;width:96px;height:96px;border-radius:8px;transform:rotate(-3deg)}
 .auteur-in p{margin:0 0 8px}.auteur-in .kicker{color:var(--rouge);margin-bottom:6px}
 @media (max-width:760px){.qui-grid,.cherche{grid-template-columns:1fr}.portrait{max-width:260px}.frise li{grid-template-columns:1fr;gap:4px}.auteur-in{flex-direction:column;align-items:flex-start}}
+
+/* Lecture allégée (déc. 2026) : typographie plus compacte, images en bandeau, textes repliables */
+body{font-size:16.5px;line-height:1.6}
+.une{padding-block:clamp(32px,5vw,64px) clamp(20px,3vw,32px)}
+.une h1{font-size:clamp(32px,4.6vw,56px);max-width:20ch}
+.une-grille{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin-top:24px}
+.chapo p{font-size:clamp(16.5px,1.3vw,18px)}
+.hero img{max-height:340px;object-fit:contain}
+/* sommaire en tuiles */
+.sommaire{margin-top:clamp(28px,4vw,44px);border-top:0;padding:22px clamp(18px,3vw,28px);background:var(--doux);border-radius:12px}
+.sommaire h2{font-size:13px;color:var(--noir);margin:0 0 14px}
+.sommaire ol{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.sommaire a{border:0;background:#fff;border-radius:8px;padding:14px 16px;font-size:16px;align-items:center;height:100%;box-shadow:0 1px 0 var(--ligne)}
+.sommaire a:hover{padding-left:16px;box-shadow:0 8px 20px -14px rgba(17,17,17,.45)}
+.sommaire b{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:5px;background:var(--rouge);color:#fff;font-size:14px;transform:rotate(-6deg);flex:none}
+/* chiffres clés */
+.chiffres{padding-block:clamp(32px,4vw,52px)}
+.chiffres h2{margin-bottom:24px}
+.kgrid{gap:28px 32px}
+.k strong{font-size:clamp(28px,2.8vw,38px)}
+.k strong::after{margin-top:12px;height:5px}
+.k p{font-size:15px;margin:12px 0 6px}
+/* parties */
+.etape{padding-block:clamp(36px,5vw,64px)}
+.etape-tete{margin-bottom:clamp(20px,3vw,28px);padding-bottom:14px;gap:16px}
+.etape-tete .rang{font-size:clamp(28px,3vw,38px);border-radius:7px}
+.etape-tete h2{font-size:clamp(24px,2.8vw,34px)}
+.photo{margin:0 0 clamp(22px,3vw,32px)}
+.photo img,.photo.collage img{aspect-ratio:16/5;object-fit:cover}
+.photo.schema img{aspect-ratio:auto;object-fit:contain}
+.nb{padding:0 12px 12px 0}.nb::before{inset:12px 0 0 12px}
+.fait{gap:clamp(20px,4vw,48px)}
+.fait + .fait{margin-top:32px;padding-top:32px}
+.fait h3{font-size:clamp(19px,1.6vw,22px);margin-bottom:10px}
+.fig{margin-bottom:16px}.fig strong{font-size:clamp(24px,2.2vw,30px)}
+.chg p{font-size:15.5px}
+.out{margin-top:14px;font-size:14px;gap:4px}
+/* textes repliables */
+.replie.ferme p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.mgrid .replie.ferme p{-webkit-line-clamp:4}
+.suite{font:inherit;font-size:14px;font-weight:700;background:none;border:0;padding:0;margin-top:8px;cursor:pointer;color:var(--noir);text-decoration:underline;text-decoration-color:var(--acc,var(--rouge));text-underline-offset:4px}
+.suite:hover{color:var(--rouge)}
+details.encart{margin-top:24px;padding:0;max-width:none}
+details.encart summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;display:flex;align-items:center;gap:10px}
+details.encart summary::-webkit-details-marker{display:none}
+details.encart summary::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc,var(--rouge));flex:none}
+details.encart summary::after{content:"+";margin-left:auto;font-size:20px;line-height:1;color:var(--gris)}
+details.encart[open] summary::after{content:"–"}
+details.encart p{padding:0 18px 18px;font-size:15.5px}
+/* sections de fin */
+.section{padding-block:clamp(36px,5vw,64px)}
+.section > .max > h2{font-size:clamp(24px,2.8vw,34px)}
+.lede{margin-bottom:22px}
+.mgrid,.cgrid{gap:clamp(24px,4vw,44px)}
+.mgrid strong.n{font-size:clamp(22px,2vw,28px)}
+.mgrid h3,.cgrid h3{font-size:19px}
+.tendance{padding-block:clamp(36px,5vw,60px)}
+.tendance p:not(.kicker){font-size:clamp(17px,1.5vw,20px);line-height:1.55;max-width:62ch}
+.regard{padding-block:clamp(36px,5vw,60px)}
+.regard blockquote p{font-size:clamp(17px,1.5vw,20px);line-height:1.55}
+.auteur{margin-top:clamp(24px,4vw,40px)}
+.mgrid .photo.schema img{aspect-ratio:auto}
+@media (min-width:760px){.sommaire ol{grid-template-columns:repeat(3,1fr)}}

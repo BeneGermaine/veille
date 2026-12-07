@@ -27,10 +27,10 @@
  },
  "chiffres_cles": [
   {
-   "chiffre": "14-4812",
-   "texte": "la référence d'Aqua Splash, un bleu-vert entre turquoise et vert feuille, couleur de l'année 2027 de Pantone, dévoilée le 1er décembre",
-   "source": "Wallpaper, 1er déc.",
-   "url": "https://www.wallpaper.com/design-interiors/pantone-colour-of-the-year-2027"
+   "chiffre": "Aqua Splash",
+   "texte": "la couleur de l'année 2027 de Pantone (référence PANTONE 14-4812) : un bleu-vert entre turquoise et vert feuille, dévoilé le 1er décembre",
+   "source": "Pantone, fiche 14-4812",
+   "url": "https://www.pantone.com/eu/fr-fr/color-finder/14-4812-tcx"
   },
   {
    "chiffre": "+108 %",
@@ -81,7 +81,8 @@
    "image": {
     "src": "assets/img/010-main.jpg",
     "alt": "Schéma : les six tendances graphiques 2027, traits faits main, textures, collage, mise en page éditoriale, couleurs terre, un seul objet au centre",
-    "style": "collage"
+    "style": "collage",
+    "format": "schema"
    },
    "encart": {
     "titre": "Comment faire, sans changer de charte",
@@ -114,7 +115,8 @@
    "image": {
     "src": "assets/img/010-preuves.jpg",
     "alt": "Schéma : budgets médias 2027, 37 % des grands annonceurs prévoient une hausse, 22 % une baisse, 72 % attendent que les preuves d'efficacité pèsent davantage",
-    "style": "collage"
+    "style": "collage",
+    "format": "schema"
    },
    "encart": {
     "titre": "Comment lire vos clics venus de l'IA",
@@ -130,9 +132,14 @@
    ],
    "titre": "Pantone choisit Aqua Splash, un bleu-vert, comme couleur de l'année 2027",
    "mot": "Couleur de l'année",
-   "resume": "Pantone a dévoilé le 1er décembre sa couleur de l'année 2027 : Aqua Splash (PANTONE 14-4812), un bleu-vert entre turquoise et vert feuille, décrit comme une teinte inspirée de l'eau « qui redonne vie et rajeunit ». Elle succède à Cloud Dancer, le blanc cassé choisi pour 2026. Pour Leatrice Eiseman, directrice du Pantone Color Institute, elle « signale la confiance » et c'est « un pas de côté par rapport à la foule ». Pantone propose six palettes d'accords pour l'utiliser. La couleur était déjà présente dans les collections de mode printemps-été 2027, la décoration et les cosmétiques. Elle divise : certains la comparent au bleu d'une marque de joaillerie connue ou à un dentifrice. Ce n'est pas la seule couleur de l'année 2027 : WGSN, cabinet de prévision des tendances, et Coloro avaient désigné dès avril 2025 un autre bleu, Luminous Blue (code Coloro 125-28-38), « à la fois mystérieux et excentrique ». Bémol : les pages officielles de Pantone n'ont pas pu être consultées ; informations recoupées par Wallpaper et Paris Match Belgique. La valeur écran #85CED1, utilisée dans ce numéro, est indicative.",
+   "resume": "Pantone a dévoilé le 1er décembre sa couleur de l'année 2027 : Aqua Splash (PANTONE 14-4812), un bleu-vert entre turquoise et vert feuille, décrit comme une teinte inspirée de l'eau « qui redonne vie et rajeunit ». Elle succède à Cloud Dancer, le blanc cassé choisi pour 2026. Pour Leatrice Eiseman, directrice du Pantone Color Institute, elle « signale la confiance » et c'est « un pas de côté par rapport à la foule ». Pantone propose six palettes d'accords pour l'utiliser. La couleur était déjà présente dans les collections de mode printemps-été 2027, la décoration et les cosmétiques. Elle divise : certains la comparent au bleu d'une marque de joaillerie connue ou à un dentifrice. Ce n'est pas la seule couleur de l'année 2027 : WGSN, cabinet de prévision des tendances, et Coloro avaient désigné dès avril 2025 un autre bleu, Luminous Blue (code Coloro 125-28-38), « à la fois mystérieux et excentrique ». Bémol : la fiche couleur de Pantone confirme le nom et la référence, mais l'annonce officielle n'a pas pu être consultée ; informations recoupées par Wallpaper et Paris Match Belgique. La valeur écran #85CED1, utilisée dans ce numéro, est indicative.",
    "impact": "Pas question de changer de charte pour une tendance : Aqua Splash peut servir d'accent ponctuel (visuels de fin d'année, salon, campagne courte) si elle s'accorde avec vos couleurs. C'est aussi un bon prétexte à un contenu de marque : montrer comment votre charte dialogue, ou non, avec la couleur de l'année.",
    "sources": [
+    [
+     "Pantone (fiche couleur, en français)",
+     "",
+     "https://www.pantone.com/eu/fr-fr/color-finder/14-4812-tcx"
+    ],
     [
      "Wallpaper",
      "1er déc.",
@@ -291,7 +298,8 @@
    "image": {
     "src": "assets/img/010-linkedin.jpg",
     "alt": "Schéma : sauvegarder ses relations LinkedIn avant le 20 décembre, en quatre étapes",
-    "style": "collage"
+    "style": "collage",
+    "format": "schema"
    },
    "texte": "À partir du 20 décembre, le fichier d'export des relations LinkedIn ne contiendra plus l'adresse e-mail, l'entreprise actuelle ni le poste des contacts : il gardera seulement les prénoms et noms, les liens vers les profils et les dates de mise en relation. D'ici là, l'export complet reste possible ; les e-mails n'y figurent que pour les contacts qui ont autorisé ce partage. LinkedIn explique vouloir « garantir que vous gardiez l'accès à vos propres données tout en améliorant la protection de la vie privée de vos relations ». Les profils et les relations restent visibles sur LinkedIn, et vos statistiques ne changent pas : seul ce qu'on peut exporter change. Pour sauvegarder : sur ordinateur, icône « Vous » > Préférences et confidentialité > Confidentialité des données > Télécharger vos données, puis archive complète ; réponse en 24 à 48 heures, lien valable 72 heures : faites la demande vers le 15 décembre au plus tard. Bémol : la page d'aide de LinkedIn n'a pas pu être consultée directement ; informations recoupées par plusieurs médias spécialisés.",
    "impact": "Prospection : sans entreprise ni poste, l'export ne permet plus de trier vos relations par société ou par fonction ; il faudra passer par Sales Navigator (payant) ou d'autres outils. À la prochaine importation dans le CRM, rapprochez les contacts par le lien de leur profil plutôt que par leur nom. Et ne réutilisez les e-mails qu'en respectant le RGPD (base légale, information, désinscription).",

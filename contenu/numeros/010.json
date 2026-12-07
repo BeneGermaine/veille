@@ -79,7 +79,7 @@
     "tendances-2027"
    ],
    "image": {
-    "src": "assets/img/010-main.jpg",
+    "src": "assets/img/010-main-bandeau.jpg",
     "alt": "Schéma : les six tendances graphiques 2027, traits faits main, textures, collage, mise en page éditoriale, couleurs terre, un seul objet au centre",
     "style": "collage",
     "format": "schema"
@@ -113,7 +113,7 @@
     "search-console"
    ],
    "image": {
-    "src": "assets/img/010-preuves.jpg",
+    "src": "assets/img/010-preuves-bandeau.jpg",
     "alt": "Schéma : budgets médias 2027, 37 % des grands annonceurs prévoient une hausse, 22 % une baisse, 72 % attendent que les preuves d'efficacité pèsent davantage",
     "style": "collage",
     "format": "schema"
@@ -296,7 +296,7 @@
    "chiffre": "20 déc.",
    "titre": "LinkedIn retire e-mails, entreprises et postes de l'export des relations",
    "image": {
-    "src": "assets/img/010-linkedin.jpg",
+    "src": "assets/img/010-linkedin-bandeau.jpg",
     "alt": "Schéma : sauvegarder ses relations LinkedIn avant le 20 décembre, en quatre étapes",
     "style": "collage",
     "format": "schema"

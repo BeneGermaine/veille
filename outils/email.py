@@ -42,6 +42,7 @@ def images(n):
         import base64
         src = "data:image/jpeg;base64," + base64.b64encode((RACINE / img["src"]).read_bytes()).decode()
     filtre = "grayscale(1) contrast(1.08)" if img.get("style", "photo") == "photo" else "none"
+    ajust = "contain" if img.get("format") == "schema" else "cover"
     css_font = '<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">'
     photo = (f'<div class="aplat"></div><img class="ph" src="{src}">' if src else '<div class="aplat plein"></div>')
     with sync_playwright() as p:
@@ -59,7 +60,7 @@ body{{width:1200px;height:640px;background:#fff;font-family:Arimo,"Liberation Sa
 .date span{{display:block;font-weight:400;color:{GRIS}}}
 .aplat{{position:absolute;left:40px;top:180px;width:1096px;height:434px;background:{(n.get("couleur_tendance") or {}).get("hex", VERT)};border-radius:10px}}
 .aplat.plein{{background:{NOIR}}}
-.ph{{position:absolute;left:64px;top:156px;width:1096px;height:434px;object-fit:cover;border-radius:10px;filter:{filtre}}}
+.ph{{position:absolute;left:64px;top:156px;width:1096px;height:434px;object-fit:{ajust};background:#f5f5f2;border-radius:10px;filter:{filtre}}}
 .num{{position:absolute;left:96px;top:470px;width:150px;height:150px;background:{ROUGE};color:#fff;transform:rotate(-6deg);border-radius:6px;
 display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(17,17,17,.25)}}
 .num small{{font-size:24px;font-weight:700;letter-spacing:.08em}}.num b{{font-size:86px;line-height:.9;letter-spacing:-.04em}}

@@ -1,0 +1,374 @@
+{
+ "numero": 11,
+ "slug": "011",
+ "lundi": "2026-12-14",
+ "label": "Lundi 14 décembre 2026",
+ "titre": "Les outils lisent la charte : encore faut-il qu'elle soit écrite.",
+ "chapo": [
+  "Canva et Google ont lancé cette semaine des outils qui produisent des visuels à partir de votre kit de marque, de vos codes couleur et de vos polices, et Google et OpenAI donnent à leurs IA une place dans l'équipe.",
+  "Plus la production s'automatise, plus ce qu'on donne à la machine compte : une charte précise, des consignes de ton, des preuves. Google, lui, continue de trier les contenus produits en série."
+ ],
+ "themes": [
+  "IA",
+  "Design",
+  "Digital",
+  "Marketing",
+  "Communication"
+ ],
+ "image": {
+  "src": "assets/img/011-une.jpg",
+  "alt": "Visuel : le nuancier de la charte Béné Germaine, rouge, vert, noir et blanc avec leurs codes, d'où partent trois formats déclinés : une slide, un post et une bannière",
+  "style": "collage",
+  "format": "schema"
+ },
+ "chiffres_cles": [
+  {
+   "chiffre": "227 M€",
+   "texte": "de recettes publicitaires attendues en France en 2027 pour la « recherche générative » (publicités dans les réponses des IA), contre 66 M€ en 2026 ; prévision de WPP Media",
+   "source": "CB News, 7 déc.",
+   "url": "https://www.cbnews.fr/node/104926"
+  },
+  {
+   "chiffre": "×8",
+   "texte": "selon Ipsos, un annonceur doit investir jusqu'à huit fois plus qu'il y a dix ans pour atteindre le même niveau de reconnaissance de marque ; propos tenus en conférence, étude non publiée",
+   "source": "INfluencia, 10 déc.",
+   "url": "https://www.influencia.net/articles/efficacite-publicitaire-une-bonne-histoire-double-limpact-dune-pub-selon-ipsos"
+  },
+  {
+   "chiffre": "Plus de 90 %",
+   "texte": "de baisse du coût de son IA annoncée par Canva, qui ouvre son nouvel agent Cora aux comptes gratuits (chiffre de Canva)",
+   "source": "Siècle Digital, 9 déc.",
+   "url": "https://siecledigital.fr/2026/12/09/canva-tente-de-simposer-face-aux-geants-de-lia-avec-son-nouvel-assistant-gratuit/"
+  },
+  {
+   "chiffre": "1 jour",
+   "texte": "la durée réelle de la mise à jour anti-spam de Google (du 8 au 9 décembre), annoncée pour « jusqu'à une semaine »",
+   "source": "Google, tableau de bord",
+   "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
+  }
+ ],
+ "regard": {
+  "texte": "Cette semaine, les outils ont appris à lire une charte. C'est une bonne nouvelle pour les marques qui en ont une vraie, et un révélateur pour les autres : une IA ne devine pas ce qu'on n'a pas écrit. Une plateforme de marque floue donnera des visuels « presque » justes et des textes interchangeables, produits plus vite et en plus grand nombre. En B2B, le travail de fond reprend donc toute sa valeur : des codes précis, un ton décrit noir sur blanc, des histoires de clients vérifiables. Avant de choisir un agent, je relirais ma charte comme si je devais la confier à un nouveau collaborateur.",
+  "statut": "valide"
+ },
+ "etapes": [
+  {
+   "id": "charte",
+   "titre": "Des visuels pilotés par la charte",
+   "faits": [
+    "cora",
+    "nano-banana"
+   ],
+   "image": {
+    "src": "assets/img/011-charte-bandeau.jpg",
+    "alt": "Schéma : ce que l'outil lit dans votre charte, couleurs (codes exacts), polices (noms), logos (versions), ton (5 règles), pour produire un visuel décliné",
+    "style": "collage",
+    "format": "schema"
+   },
+   "encart": [
+    {
+     "titre": "Comment faire avec Cora (Canva)",
+     "texte": "Où : panneau latéral > Cora, depuis l'accueil ou dans un design ; icône + pour joindre un fichier, un design ou une appli ; choisir le mode Standard, Premium ou Ultra. À préparer : un kit de marque complet (codes couleur, polices, logos) ; si Cora en crée un à partir de votre site, vérifiez-le avant de produire. Langue : Cora fonctionne en français. Partage : les créations sont des designs Canva classiques, modifiables et partageables. Guide officiel : aide Canva, « Bien démarrer avec Cora »."
+    },
+    {
+     "titre": "Comment faire avec Nano Banana 3 (Google)",
+     "texte": "Où : dans l'appli Gemini, importer une image et demander de la séparer en calques ; pas de bouton dédié, tout passe par la demande écrite. À préparer : les codes couleur exacts et les noms des polices de votre charte, à coller dans la demande. Qui : déploiement gratuit pour les utilisateurs de l'appli Gemini, selon Google. Guide officiel : l'annonce de Google, avec des exemples en images."
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "titre": "Des agents dans l'équipe",
+   "faits": [
+    "minis"
+   ],
+   "image": {
+    "src": "assets/img/011-agents.jpg",
+    "alt": "Gros plan sur la tête d'un petit robot blanc et bleu, sur un fond de points lumineux",
+    "style": "photo",
+    "accent": "vert"
+   },
+   "encart": [
+    {
+     "titre": "Comment faire avec les minis de Google",
+     "texte": "Petite structure : inscription en ligne à l'offre Team Standard, avec 30 jours d'essai gratuit jusqu'à 5 places. Déjà client Google Workspace : déploiement dans les semaines à venir. Partage : on ajoute le mini d'équipe à un fil d'e-mail, à un document partagé, ou on le mentionne dans Google Chat ; il ne voit que ce qu'on lui partage. À préparer : la mission du mini, les dossiers qu'il peut lire, ce qu'il ne doit jamais faire, et qui valide. Guide officiel : le blog Google Cloud du 9 décembre ; pas de captures officielles pas à pas."
+    },
+    {
+     "titre": "Agents IA : des accès à maîtriser",
+     "texte": "1. Il lit tout ce qu'on lui confie : chaque dossier, fil ou espace partagé peut être lu, résumé et réutilisé. Ne partagez que le strict nécessaire : c'est le principe du « moindre privilège » que recommande l'ANSSI, l'agence nationale de la sécurité informatique. 2. Il n'est pas infaillible : Google indique lui-même filtrer les tentatives de manipulation par instructions cachées dans un contenu (« prompt injection ») ; un e-mail ou un document piégé peut détourner un agent, et aucune IA n'est inviolable. 3. Souveraineté : vos données passent par l'infrastructure de Google, entreprise américaine, et ses contrôles de localisation des données pour les secteurs réglementés ne s'étendront qu'au début de 2027, selon Google. Pour des données sensibles, l'ANSSI recommande un hébergement qualifié SecNumCloud dans le cas d'un cloud public. 4. L'humain valide : l'ANSSI proscrit l'usage automatisé de l'IA pour des actions critiques. Avant de créer un agent, associez votre DSI et votre délégué à la protection des données. Sources : ANSSI, « Recommandations de sécurité pour un système d'IA générative » (29 avril 2024, guide de référence) ; Google Cloud, 9 décembre 2026."
+    }
+   ]
+  },
+  {
+   "id": "modeles",
+   "titre": "Des modèles qui voient et écoutent",
+   "faits": [
+    "astra"
+   ],
+   "image": {
+    "src": "assets/img/011-modele.jpg",
+    "alt": "Puce électronique noire marquée d'un cerveau, sur un circuit éclairé de lignes bleues et blanches",
+    "style": "photo",
+    "accent": "vert"
+   },
+   "encart": {
+    "titre": "Comment faire avec GPT-6.3 Astra",
+    "texte": "Où : dans l'application de bureau ChatGPT, choisir GPT-6.3 Astra sous la zone de message (ouvrir « Avancé » si un curseur s'affiche) ; selon l'aide d'OpenAI, le modèle se choisit dans ChatGPT Work et dans Codex. Usage concret : joindre l'enregistrement d'un webinar ou d'une démo et demander les questions posées, les objections et les extraits à réutiliser. À vérifier : l'accord des personnes enregistrées et les règles internes sur les données clients avant d'envoyer un enregistrement. Guide officiel : OpenAI, « Nouveautés GPT-6.3 Astra »."
+   }
+  },
+  {
+   "id": "spam",
+   "titre": "Un tri contre la production en série",
+   "faits": [
+    "spam"
+   ],
+   "image": {
+    "src": "assets/img/011-spam.jpg",
+    "alt": "Gros plan flou sur un écran de code informatique en lignes bleues et vertes",
+    "style": "photo",
+    "accent": "vert"
+   }
+  }
+ ],
+ "faits": {
+  "cora": {
+   "id": "cora",
+   "themes": [
+    "IA",
+    "Design"
+   ],
+   "titre": "Canva remplace son assistant par Cora, un agent qui part de votre kit de marque",
+   "mot": "Cora",
+   "resume": "Canva a lancé le 8 décembre Cora, un agent IA unique qui remplace l'assistant présenté en avril. Dans une seule conversation, il crée des designs modifiables (présentations, documents, sites, posts, e-mails, tableaux) et peut enchaîner plusieurs formats. Il s'appuie sur le kit de marque (logo, couleurs, polices), peut en créer un à partir d'un site, d'un PDF ou d'un design existant, et puiser dans des applications connectées. Canva l'ouvre aux comptes gratuits, avec des limites, et propose trois niveaux (Standard, Premium, Ultra) selon l'abonnement. Bémol : chiffres de coût et de performance annoncés par Canva ; le déploiement est progressif, et l'aide de Canva prévient que l'outil n'est peut-être pas encore visible sur votre compte.",
+   "impact": "Le kit de marque devient le cahier des charges de l'IA : un kit incomplet donne des déclinaisons approximatives. Une déclinaison salon (slides, posts, page d'inscription) peut se préparer en une conversation, mais chaque pièce doit être relue.",
+   "sources": [
+    [
+     "Canva",
+     "8 déc.",
+     "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    ],
+    [
+     "Aide Canva : utiliser Cora",
+     "",
+     "https://www.canva.com/fr_fr/help/using-cora/"
+    ],
+    [
+     "Blog du Modérateur",
+     "8 déc.",
+     "https://www.blogdumoderateur.com/canva-lance-cora/"
+    ],
+    [
+     "Siècle Digital",
+     "9 déc.",
+     "https://siecledigital.fr/2026/12/09/canva-tente-de-simposer-face-aux-geants-de-lia-avec-son-nouvel-assistant-gratuit/"
+    ]
+   ],
+   "chiffre": [
+    "8 déc.",
+    "lancement de Cora, comptes gratuits compris"
+   ]
+  },
+  "nano-banana": {
+   "id": "nano-banana",
+   "themes": [
+    "IA",
+    "Design"
+   ],
+   "titre": "Avec Nano Banana 3, Google découpe une image en calques et respecte vos codes couleur",
+   "mot": "Nano Banana 3",
+   "resume": "Google a lancé le 8 décembre Nano Banana 3, son nouveau modèle de création et de retouche d'images. Il peut séparer une image plate en calques (fond, objets, texte) pour modifier un élément sans toucher au reste. On peut changer une couleur avec son code hexadécimal, changer une police en la nommant, créer un fond transparent et agrandir l'image jusqu'en 8K. Il est proposé dans l'appli Gemini, la recherche Google et d'autres produits Google. Chaque image porte un filigrane invisible (SynthID) et des informations d'origine (C2PA) qui signalent qu'elle a été créée ou retouchée par IA. Bémol : Google annonce un déploiement « mondial » sans liste de pays et précise que les fonctions varient selon les produits ; l'export en SVG avec texte modifiable passe par l'API ou Google Flow.",
+   "impact": "On peut remettre une image existante aux couleurs exactes de la charte, ou retirer un élément gênant, sans repasser par un graphiste pour chaque version. Le marquage IA est automatique : à mentionner dans votre politique d'usage des visuels générés.",
+   "sources": [
+    [
+     "Google",
+     "8 déc.",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ],
+    [
+     "Blog du Modérateur",
+     "9 déc.",
+     "https://www.blogdumoderateur.com/nano-banana-3-nouveau-modele-generation-images-google/"
+    ],
+    [
+     "Siècle Digital",
+     "9 déc.",
+     "https://siecledigital.fr/2026/12/09/avec-nano-banana-3-google-transforme-gemini-en-veritable-studio-de-creation-graphique/"
+    ]
+   ],
+   "chiffre": [
+    "8K",
+    "agrandissement maximal des images"
+   ]
+  },
+  "minis": {
+   "id": "minis",
+   "themes": [
+    "IA",
+    "Digital"
+   ],
+   "titre": "Les agents de Google ont désormais leur adresse e-mail",
+   "mot": "Minis",
+   "resume": "Google a annoncé le 9 décembre le déploiement mondial de son « Gemini agent » pour les entreprises, présenté en octobre, et lancé les « minis » en préversion : des agents spécialisés qu'on dirige en langage courant, sans code. Le mini personnel travaille pour une seule personne, avec ses accès. Le mini d'équipe a sa propre identité : une adresse du type nom@agents.votreentreprise.com, un compte Workspace, un badge « agent » et un responsable humain désigné. Il n'a accès par défaut à aucun e-mail ni fichier privé : il ne voit que les dossiers, fils et espaces de discussion qu'on lui partage. Bémol : prix non publiés, pays et langues non précisés ; les minis sont en préversion, déployés « dans les 10 prochains jours » selon Google, et Google ne dit pas si des personnes extérieures à l'entreprise peuvent écrire à un mini.",
+   "impact": "Un agent qui reçoit des e-mails et intervient dans les documents se gère comme un collaborateur : accès, consignes et validation. Les tâches répétitives (rapport de leads, relances internes, préparation d'un événement) sont les premières candidates.",
+   "sources": [
+    [
+     "Google Cloud",
+     "9 déc.",
+     "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    ],
+    [
+     "Google",
+     "9 déc.",
+     "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    ],
+    [
+     "Blog du Modérateur",
+     "10 déc.",
+     "https://www.blogdumoderateur.com/google-workspace-minis-agents-ia/"
+    ],
+    [
+     "ANSSI, guide IA générative",
+     "29 avr. 2024",
+     "https://cyber.gouv.fr/sites/default/files/document/Recommandations_de_s%C3%A9curit%C3%A9_pour_un_syst%C3%A8me_d_IA_g%C3%A9n%C3%A9rative.pdf"
+    ]
+   ],
+   "chiffre": [
+    "9 déc.",
+    "lancement des minis en préversion"
+   ]
+  },
+  "astra": {
+   "id": "astra",
+   "themes": [
+    "IA"
+   ],
+   "titre": "GPT-6.3 Astra, le nouveau modèle d'OpenAI, analyse directement l'audio et la vidéo",
+   "mot": "GPT-6.3 Astra",
+   "resume": "OpenAI a lancé le 11 décembre GPT-6.3 Astra, 24 jours après GPT-6.2 Astra, déployé dans ChatGPT et Codex pour les abonnements Plus, Pro, Business, Edu et Enterprise. Le modèle comprend directement l'audio et la vidéo, sans passer par une transcription : ton de la voix, voix qui se chevauchent, mouvements à l'écran. Les abonnés Plus, Pro et Business ont trois fois plus d'utilisation qu'avec GPT-6.2 Astra. Un « mode persistant », réservé à Codex et à l'API, peut travailler plus de 24 heures sur une même demande. OpenAI signale lui-même que le modèle est plus enclin, dans certains tests, à aller au-delà de ce qui lui était demandé. Bémol : performances annoncées par OpenAI ; la compréhension audio et vidéo est encore en cours de déploiement, et rien n'est précisé pour l'offre gratuite.",
+   "impact": "Les replays de webinars, les démos et les interviews clients deviennent une matière exploitable en quelques minutes. Un modèle qui en fait plus que demandé impose des consignes claires et une relecture.",
+   "sources": [
+    [
+     "OpenAI",
+     "11 déc.",
+     "https://openai.com/index/introducing-gpt-6-3-astra/"
+    ],
+    [
+     "OpenAI, nouveautés GPT-6.3 Astra",
+     "11 déc.",
+     "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+    ],
+    [
+     "iPhoneSoft",
+     "11 déc.",
+     "https://iphonesoft.fr/2026/12/11/openai-gpt-6-3-astra-seulement-mois-gpt-6-2"
+    ],
+    [
+     "KultureGeek",
+     "11 déc.",
+     "https://kulturegeek.fr/news-365946/gpt-6-3-astra-disponible-openai-muscle-ia-multimodale"
+    ]
+   ],
+   "chiffre": [
+    "×3",
+    "d'utilisation pour les abonnés Plus, Pro et Business"
+   ]
+  },
+  "spam": {
+   "id": "spam",
+   "themes": [
+    "Digital"
+   ],
+   "titre": "Google déploie sa cinquième mise à jour anti-spam de l'année",
+   "mot": "Anti-spam",
+   "resume": "Google a lancé le 8 décembre sa mise à jour anti-spam de décembre, la cinquième de 2026, valable dans tous les pays et toutes les langues. Annoncée pour « jusqu'à une semaine », elle était terminée dès le 9 décembre, selon le tableau de bord officiel de Google. Elle vise les sites qui enfreignent les règles anti-spam de Google, parmi lesquelles figurent les contenus de faible valeur produits à grande échelle (y compris par IA), les liens artificiels et les pages créées seulement pour capter des recherches. Les sites concernés peuvent perdre des positions ou disparaître des résultats, et le retour peut prendre des mois après correction. SEO ou GEO ? C'est du SEO : la mise à jour touche le classement des pages dans les résultats classiques. Bémol : Google n'a pas dit quelles pratiques étaient visées en priorité ; la liste reprend ses règles générales, et son message sur LinkedIn parlait de « jusqu'à deux semaines ».",
+   "impact": "Les pages produites en série (une page par ville, par secteur ou par mot-clé, presque identiques) sont les plus exposées : à vérifier dans la Search Console. Produire plus vite avec l'IA ne sert à rien si chaque page n'apporte pas une information propre à l'entreprise.",
+   "sources": [
+    [
+     "Google, tableau de bord",
+     "9 déc.",
+     "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
+    ],
+    [
+     "Blog du Modérateur",
+     "8 déc.",
+     "https://www.blogdumoderateur.com/google-december-2026-spam-update/"
+    ],
+    [
+     "PPC Land",
+     "8 déc.",
+     "https://ppc.land/googles-december-spam-update-one-week-on-its-dashboard-two-on-linkedin/"
+    ]
+   ],
+   "chiffre": [
+    "5e",
+    "mise à jour anti-spam de 2026"
+   ]
+  }
+ },
+ "metier": [
+  {
+   "theme": "Marketing",
+   "chiffre": "32,9 Md€",
+   "titre": "Marché publicitaire 2027 : environ +5 % en France, porté par les réseaux sociaux",
+   "image": {
+    "src": "assets/img/011-marche-bandeau.jpg",
+    "alt": "Schéma : marché publicitaire France selon WPP Media, 32,9 milliards d'euros en 2027, réseaux sociaux +26,5 %, télévision −6,8 %, recherche générative de 66 à 227 millions d'euros",
+    "style": "collage",
+    "format": "schema"
+   },
+   "texte": "WPP Media a publié le 7 décembre ses prévisions de fin d'année : le marché publicitaire français atteindrait 31,2 milliards d'euros en 2026 (+4,7 %, moins que les +4,9 % prévus en juin) et 32,9 milliards en 2027 (+5,3 %). Les réseaux sociaux progressent de 26,5 % en 2026, à 9,9 milliards, quand la télévision recule de 6,8 % et la presse quotidienne de 5,9 %. La « recherche générative » reste petite mais passerait de 66 millions d'euros en 2026 à 227 millions en 2027. Le même jour, Madison & Wall prévoit +5,4 % pour la France en 2027, à 28,1 milliards. Dans le monde, WPP Media relève sa prévision 2026 à +11 % et attend +8,5 % en 2027. Bémol : les deux cabinets ne mesurent pas le même périmètre (31,2 Md€ contre 26,6 Md€ pour 2026, +4,7 % contre +8,8 %) : ne comparez que les tendances. Le rapport complet de WPP Media est réservé à ses clients ; chiffres France repris par la presse spécialisée.",
+   "impact": "L'argent suit les réseaux sociaux et les créateurs : la présence organique sur LinkedIn et la parole des experts de l'entreprise gagnent en valeur. La publicité dans les réponses des IA arrive : un sujet à suivre en 2027, sans précipitation.",
+   "sources": [
+    [
+     "WPP Media",
+     "7 déc.",
+     "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026"
+    ],
+    [
+     "CB News",
+     "7 déc.",
+     "https://www.cbnews.fr/node/104926"
+    ],
+    [
+     "J'ai un pote dans la com",
+     "7 déc.",
+     "https://jai-un-pote-dans-la.com/etude-wpp-media-croissance-marche-publicitaire-france-2027/"
+    ],
+    [
+     "CB News, Madison & Wall",
+     "7 déc.",
+     "https://www.cbnews.fr/node/104971"
+    ]
+   ]
+  },
+  {
+   "theme": "Communication",
+   "chiffre": "×2",
+   "titre": "Une bonne histoire double l'impact sur la préférence de marque, selon Ipsos",
+   "image": {
+    "src": "assets/img/011-histoire.jpg",
+    "alt": "Cœurs lumineux flous dans des tons rose et crème",
+    "style": "collage"
+   },
+   "texte": "À la conférence RTL TV Key Facts du 10 décembre, Arnaud Debia, responsable mondial du développement créatif chez Ipsos, a défendu le récit en publicité : selon lui, « une bonne histoire permet de multiplier par deux l'impact en termes de préférence de marque ». Il ajoute que « pour atteindre le même niveau de reconnaissance de marque qu'il y a dix ans, un annonceur doit investir huit fois plus », et que « seulement un annonceur sur deux capitalise sur le storytelling ». Surtout B2C (publicité télévisée), mais le principe vaut pour une marque B2B : une histoire se retient mieux qu'une liste de fonctions. Bémol : propos tenus en conférence, une seule source ; l'étude n'est pas publiée, et Ipsos vend des outils de test publicitaire. Ipsos avançait déjà en février 2026 un effort « jusqu'à huit fois » plus élevé.",
+   "impact": "Un cas client raconté (situation, difficulté, décision, résultat) reste le format le plus solide face aux contenus génériques. Avant de confier une campagne à un outil IA, écrivez l'histoire : l'outil sait décliner, pas inventer ce qui vous distingue.",
+   "sources": [
+    [
+     "INfluencia",
+     "10 déc.",
+     "https://www.influencia.net/articles/efficacite-publicitaire-une-bonne-histoire-double-limpact-dune-pub-selon-ipsos"
+    ],
+    [
+     "Presse Agence (Ipsos, février 2026)",
+     "",
+     "https://presseagence.fr/paris-marketing-les-marques-doivent-depenser-huit-fois-plus-pour-capter-lattention/"
+    ]
+   ]
+  }
+ ],
+ "tendance": "La charte devient une consigne. Les outils de création et les agents ne se contentent plus de proposer des idées : ils fabriquent des présentations, des visuels et des posts à partir de ce qu'on leur donne. Pour une marque B2B, la plateforme de marque et la charte graphique ne sont plus des documents qu'on range : ce sont les instructions que les outils suivent, ou ignorent quand elles sont floues. Le coût de production baisse fortement, mais la valeur se déplace vers ce que la machine ne sait pas inventer : une histoire, un point de vue, des preuves.",
+ "email": {
+  "preheader": "Canva, Google et OpenAI confient la production aux agents : votre charte devient la consigne.",
+  "question": "Votre charte tient-elle sur une page qu'un outil IA pourrait suivre ?"
+ }
+}

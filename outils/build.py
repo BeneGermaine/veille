@@ -123,7 +123,8 @@ def page_numero(n, prec, suiv, base):
         faits = "".join(bloc_fait(n["faits"][fid]) for fid in x["faits"])
         enc = ""
         if x.get("encart"):
-            enc = f'<details class="encart"><summary>{e(x["encart"]["titre"])}</summary><p>{e(x["encart"]["texte"])}</p></details>'
+            encs = x["encart"] if isinstance(x["encart"], list) else [x["encart"]]
+            enc = "".join(f'<details class="encart"><summary>{e(c["titre"])}</summary><p>{e(c["texte"])}</p></details>' for c in encs)
         et.append(f'''<section class="etape wrap {(("ton-aqua", "ton-rouge", "ton-aqua", "ton-vert") if n.get("couleur_tendance") else ("ton-rouge", "ton-vert", "ton-rouge", "ton-vert"))[i % 4]}" id="{x["id"]}" aria-labelledby="h-{x["id"]}"><div class="max">
   <div class="etape-tete"><span class="rang gsq" aria-hidden="true">{i + 1:02d}</span><div><p class="kicker">Le fil de la semaine</p><h2 id="h-{x["id"]}">{e(x["titre"])}</h2></div></div>
   {photo(base, x.get("image"))}{faits}{enc}</div>

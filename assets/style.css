@@ -346,3 +346,7 @@ details.encart p{padding:0 18px 18px;font-size:15.5px}
 .etape .chg:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(17,17,17,.45)}
 .tendance{padding-block:clamp(48px,6vw,84px)}
 .tendance p:not(.kicker){font-size:clamp(21px,2.2vw,28px);line-height:1.4;font-weight:700;letter-spacing:-.015em;max-width:48ch}
+/* Ouverture au format bandeau (schéma 4:1) : pleine largeur sous le chapô */
+.une-grille:has(.hero.schema){grid-template-columns:1fr}
+.une-grille:has(.hero.schema) .chapo{max-width:68ch}
+.hero.schema img{max-height:none}

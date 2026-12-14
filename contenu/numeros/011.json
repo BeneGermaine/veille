@@ -17,6 +17,7 @@
  ],
  "image": {
   "src": "assets/img/011-une.jpg",
+  "cote": "assets/img/011-une-cote.jpg",
   "alt": "Visuel : le nuancier de la charte Béné Germaine, rouge, vert, noir et blanc avec leurs codes, d'où partent trois formats déclinés : une slide, un post et une bannière",
   "style": "collage",
   "format": "schema"

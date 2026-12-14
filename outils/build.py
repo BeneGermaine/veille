@@ -1,3 +1,4 @@
+import re
 """Génère le site de la veille à partir des fichiers de contenu.
 
 Usage : python3 outils/build.py            (génère les pages HTML)
@@ -92,7 +93,25 @@ def photo(base, img, cls="photo"):
     if img.get("format") == "schema":
         style += " schema"
     acc = " acc-vert" if img.get("accent") == "vert" else ""
-    return f'<figure class="{cls} {style}{acc} reveal"><img src="{base}{e(img["src"])}" alt="{e(img.get("alt", ""))}" loading="lazy">{cap}</figure>'
+    src = f'<source media="(min-width:861px)" srcset="{base}{e(img["cote"])}">' if img.get("cote") else ""
+    balise = f'<img src="{base}{e(img["src"])}" alt="{e(img.get("alt", ""))}" loading="lazy">'
+    if src:
+        style += " cote"
+        balise = f"<picture>{src}{balise}</picture>"
+    return f'<figure class="{cls} {style}{acc} reveal">{balise}{cap}</figure>'
+
+
+def une_bloc(n, base):
+    """Titre, chapô et visuel d'ouverture. Avec une version « cote » (portrait) du visuel,
+    le titre et le chapô passent à gauche et le visuel occupe la colonne de droite sur grand écran."""
+    h1 = f'<h1>{e(n["titre"])}</h1>'
+    chapo = f'<div class="chapo">{"".join(f"<p>{e(x)}</p>" for x in n["chapo"])}</div>'
+    img = n.get("image") or {}
+    if img.get("cote"):
+        t = re.sub(r"(\w+(?:-\w+)+)", r'<span class="insec">\1</span>', e(n["titre"]).replace(" :", "\u00a0:").replace(" ?", "\u00a0?"))
+        h1 = f"<h1>{t}</h1>"
+        return f'<div class="une-grille une-cote"><div>{h1}{chapo}</div>{photo(base, img, "hero")}</div>'
+    return f'{h1}\n  <div class="une-grille">{chapo}{photo(base, n.get("image"), "hero")}</div>'
 
 
 def lien_out(url, label, petit=""):
@@ -172,8 +191,7 @@ def page_numero(n, prec, suiv, base):
 <nav class="collant" aria-label="Parties de ce numéro" hidden><div class="max">{collant}</div></nav>
 <div class="une wrap"><div class="max">
   <div class="meta"><span class="num">N° {n["numero"]}</span><span>{e(n["label"])}</span></div>
-  <h1>{e(n["titre"])}</h1>
-  <div class="une-grille"><div class="chapo">{"".join(f"<p>{e(x)}</p>" for x in n["chapo"])}</div>{photo(base, n.get("image"), "hero")}</div>
+  {une_bloc(n, base)}
 </div></div>
 <div class="wrap"><div class="max"><nav class="sommaire" aria-labelledby="t-som"><h2 id="t-som">Au sommaire</h2><ol>{sommaire}</ol></nav></div></div>
 <section class="chiffres wrap" aria-labelledby="t-k" style="margin-top:clamp(48px,7vw,88px)"><div class="max"><h2 id="t-k">Les chiffres à retenir</h2><div class="kgrid">{cles}</div></div></section>

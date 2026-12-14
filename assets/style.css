@@ -350,3 +350,10 @@ details.encart p{padding:0 18px 18px;font-size:15.5px}
 .une-grille:has(.hero.schema){grid-template-columns:1fr}
 .une-grille:has(.hero.schema) .chapo{max-width:68ch}
 .hero.schema img{max-height:none}
+/* Ouverture avec visuel portrait à droite (grand écran) ; bandeau sous le chapô sur mobile */
+.une-grille.une-cote:has(.hero){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;margin-top:0}
+.une-grille.une-cote:has(.hero) .chapo{max-width:62ch;margin-top:28px}
+.une-grille.une-cote .hero.cote img{max-height:none;width:100%}
+@media (max-width:860px){.une-grille.une-cote:has(.hero){grid-template-columns:1fr}}
+.une-cote h1{font-size:clamp(40px,5vw,68px)}
+.insec{white-space:nowrap}
